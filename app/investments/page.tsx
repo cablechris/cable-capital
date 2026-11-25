@@ -189,8 +189,8 @@ export default function Investments() {
           </div>
           <LogoGrid items={logos.venture} />
         </section>
-        <Link className="about-inline-link" href="/work-with-chris">
-          Work with Chris <span aria-hidden="true">↗</span>
+        <Link className="about-inline-link" href="/advisory">
+          Advisory <span aria-hidden="true">↗</span>
         </Link>
       </div>
     </V2Shell>

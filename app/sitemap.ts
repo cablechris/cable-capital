@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/thesis',
     '/research',
     '/investments',
-    '/work-with-chris',
+    '/advisory',
     '/barbell',
     '/about',
     '/thesis/photonic-interconnect',

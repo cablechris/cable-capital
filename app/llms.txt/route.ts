@@ -43,7 +43,7 @@ Cable Capital contains first-person investment theses, decision memos, original 
 
 ## Start here
 
-- [Work with Chris](${BASE}/work-with-chris): Suitable advisory relationships, areas where Chris can help and the preferred way to make contact.
+- [Advisory](${BASE}/advisory): Research, strategy and capital advisory for founders, fund managers and investors, including fundraising, partnerships, restructuring and special situations.
 - [About Chris Cable](${BASE}/about): Background, investment approach and canonical identity page.
 - [Selected investments](${BASE}/investments): A dated selection of funds, DAOs and venture investments, with Chris's role stated where relevant.
 - [Investment archive](${BASE}/thesis): Current theses and decision memos.

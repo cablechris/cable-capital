@@ -8,6 +8,7 @@ const navigation = [
   { href: '/thesis', label: 'Theses & memos' },
   { href: '/research', label: 'Research & writing' },
   { href: '/investments', label: 'Investments' },
+  { href: '/advisory', label: 'Advisory' },
   { href: '/about', label: 'About' },
 ];
 

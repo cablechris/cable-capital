@@ -26,6 +26,7 @@ const nextConfig = {
   // slugs; only the aggregate indexes moved.
   async redirects() {
     return [
+      { source: '/work-with-chris', destination: '/advisory', permanent: true },
       { source: '/v2', destination: '/', permanent: true },
       { source: '/v2/barbell', destination: '/barbell', permanent: true },
       { source: '/memos', destination: '/thesis', permanent: true },
@@ -36,4 +37,4 @@ const nextConfig = {
   },
 }
 
-module.exports = nextConfig 
+module.exports = nextConfig
