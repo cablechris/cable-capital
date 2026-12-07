@@ -29,6 +29,18 @@ export interface ArchiveEntry {
 
 export const archive: ArchiveEntry[] = [
   {
+    slug: 'rainstick',
+    href: '/memos/rainstick',
+    type: 'Memo',
+    title: 'Rainstick',
+    deck: 'Electric fields for seeds. I passed once; now I think it is a mine-rehabilitation business first, with a long option on bioelectricity.',
+    description:
+      'STARTER. Rainstick treats seeds with tuned electric fields. I passed earlier in the year on the moat. The case that changed my mind is native-species mine rehabilitation, where the science is strongest, nobody else is competing and Rio Tinto is in a multi-year pilot. Agriculture and a predictive bioelectric model are upside.',
+    status: 'STARTER',
+    date: '2026-12-07',
+    displayDate: 'Dec 2026',
+  },
+  {
     slug: 'textql',
     href: '/memos/textql',
     type: 'Memo',

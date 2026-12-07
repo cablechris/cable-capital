@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/memos/panthalassa',
     '/memos/dolphin-network',
     '/memos/textql',
+    '/memos/rainstick',
     '/papers/emergent-culture',
     '/papers/sparse-bioelectric-control',
     '/papers/thermodynamic-computing-moat',

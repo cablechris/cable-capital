@@ -10,6 +10,7 @@ const titles = new Map([
 
 // Connections are curated; link titles come from the existing publication data.
 const connections: Record<string, string[]> = {
+  '/memos/rainstick': ['/papers/sparse-bioelectric-control', '/memos/textql'],
   '/memos/textql': ['/thesis/photonic-interconnect', '/papers/thermodynamic-computing-moat'],
   '/memos/venice': ['/memos/dolphin-network', '/papers/emergent-culture'],
   '/memos/dolphin-network': ['/memos/venice', '/papers/emergent-culture'],
