@@ -69,7 +69,7 @@ export default function Advisory() {
               outside is difficult.
             </p>
             <p>
-              Having backed managers like Numerai, Polychain, 1kx and Bankless early, and invested
+              Having backed managers like Numerai, Polychain, Ox Partners and Bankless early, and invested
               privately across AI, robotics, space and nuclear, I work with a small number of
               allocators on three things:
             </p>

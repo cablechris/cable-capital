@@ -13,7 +13,7 @@ const selectedRecord = [
   { year: '2013', name: 'Bitcoin', role: 'Initial investment' },
   { year: '2015', name: 'Numerai', role: 'Backed at inception' },
   { year: '2016', name: 'Polychain Capital', role: 'Backed at inception' },
-  { year: '2017', name: '1kx', role: 'Backed at inception' },
+  { year: '2019', name: 'Ox Partners', role: 'Backed at inception' },
   { year: '2020', name: 'Flamingo DAO', role: 'Helped establish' },
   { year: '2022', name: 'Bankless Ventures', role: 'Backed at inception' },
 ]
@@ -22,7 +22,6 @@ const logos: { funds: LogoItem[]; companies: LogoItem[] } = {
   funds: [
     { href: 'https://numer.ai/', src: '/assets/logos/numerai.png', alt: 'Numerai logo', name: 'Numerai' },
     { href: 'https://polychain.capital/', src: '/assets/logos/Polychain.png', alt: 'Polychain Capital logo', name: 'Polychain' },
-    { href: 'https://1kx.capital/', name: '1kx' },
     { href: 'https://bankless.ventures/', src: '/assets/logos/banklessventures.png', alt: 'Bankless Ventures logo', name: 'Bankless Ventures' },
     { href: 'https://ox.partners/', src: '/assets/logos/0xpartners.png', alt: 'Ox Partners logo', name: 'Ox Partners' },
     { href: 'https://flamingodao.xyz/', src: '/assets/logos/flamingo.png', alt: 'Flamingo DAO logo', name: 'Flamingo DAO' },

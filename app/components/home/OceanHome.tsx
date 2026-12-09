@@ -31,7 +31,7 @@ const writing = featuredSlugs
 const earlyBacker = [
   { year: "2015", name: "Numerai" },
   { year: "2016", name: "Polychain Capital" },
-  { year: "2017", name: "1kx" },
+  { year: "2019", name: "Ox Partners" },
   { year: "2020", name: "Flamingo DAO" },
   { year: "2022", name: "Bankless Ventures" },
 ];
@@ -84,7 +84,7 @@ export default function OceanHome() {
 
       <section className="proof-strip content-width" aria-labelledby="proof-heading">
         <h2 id="proof-heading" className="eyebrow">
-          BACKED EARLY
+          FUNDS AND DAOS SEEDED
         </h2>
         <ul className="proof-list">
           {earlyBacker.map((item) => (
