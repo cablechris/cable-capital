@@ -25,7 +25,7 @@ vec3 ori=vec3(0.0,3.8,7.0);vec3 dir=normalize(vec3(q.x,q.y-0.23,-1.85));
 vec3 color=sky(dir);
 if(dir.y<0.035){vec3 p;float d=trace(ori,dir,p);vec3 n=normal(p,0.018+0.002*d);vec3 reflected=reflect(dir,n);float fresnel=pow(1.0-clamp(dot(n,-dir),0.0,1.0),3.0);
 float band=sin(p.x*0.12+p.z*0.07+time*0.04)*0.5+0.5;
-vec3 teal=vec3(0.07,0.65,0.53);vec3 violet=vec3(0.40,0.13,0.66);vec3 pink=vec3(0.65,0.18,0.40);
+vec3 teal=vec3(0.06,0.52,0.47);vec3 violet=vec3(0.09,0.24,0.46);vec3 pink=vec3(0.42,0.52,0.60);
 vec3 tint=mix(teal,violet,smoothstep(0.40,0.93,band));tint=mix(tint,pink,smoothstep(0.73,1.0,sin(p.x*0.07-p.z*0.1)*0.5+0.5)*0.55);
 float facing=pow(clamp(dot(n,normalize(vec3(0.4,0.75,-0.7))),0.0,1.0),3.0);
 float shine=pow(max(dot(reflect(dir,n),normalize(vec3(0.5,0.27,-1.0))),0.0),45.0);
@@ -33,7 +33,7 @@ float crest=smoothstep(0.42,1.2,p.y)*pow(1.0-n.y,0.65);
 vec3 water=vec3(0.006,0.022,0.032)+tint*(0.095+facing*0.18+crest*0.65);
 water+=sky(reflected)*fresnel*1.8+tint*shine*1.7;
 water+=vec3(0.35,0.86,0.77)*pow(max(crest,0.0),3.0)*0.48;
-float fog=1.0-exp(-d*0.008);water=mix(water,sky(dir),fog);color=mix(water,color,smoothstep(-0.005,0.025,dir.y));}
+float fog=1.0-exp(-d*0.016);water=mix(water,sky(dir),fog);color=mix(water,color,smoothstep(-0.005,0.025,dir.y));}
 float vignette=1.0-0.25*pow(length((uv-0.5)*vec2(0.9,1.0)),1.3);color*=vignette;
 color=pow(max(color,vec3(0.0)),vec3(0.88));
 color+=(hash(gl_FragCoord.xy)-0.5)/255.0;

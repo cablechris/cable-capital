@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import SiteFooter from "../site/SiteFooter";
 import SiteHeader from "../site/SiteHeader";
@@ -7,7 +8,7 @@ import { homeFontVars } from "./fonts";
 import "./ocean-home.css";
 
 // The four pieces shown on the homepage, in this order. Everything else lives at /writing.
-const featuredSlugs = ["photonic-interconnect", "panthalassa", "textql", "rainstick"];
+const featuredSlugs = ["photonic-interconnect", "panthalassa", "textql"];
 
 const writing = featuredSlugs
   .map((slug) => archive.find((entry) => entry.slug === slug))
@@ -26,6 +27,14 @@ const writing = featuredSlugs
     date: entry.date,
     displayDate: entry.displayDate,
   }));
+
+const earlyBacker = [
+  { year: "2015", name: "Numerai" },
+  { year: "2016", name: "Polychain Capital" },
+  { year: "2017", name: "1kx" },
+  { year: "2020", name: "Flamingo DAO" },
+  { year: "2022", name: "Bankless Ventures" },
+];
 
 const services = [
   {
@@ -50,18 +59,17 @@ export default function OceanHome() {
         <Ocean />
         <div className="hero-shade" />
         <SiteHeader home />
-        <div className="hero-copy">
-          <h1>
-            Cable
+        <div className="hero-copy hero-copy-v2">
+          <p className="hero-kicker">CABLE CAPITAL · SYDNEY</p>
+          <h1 className="hero-statement">
+            Private investing&nbsp;and
             <br />
-            <em>Capital.</em>
+            <em>independent advisory.</em>
           </h1>
-          <p className="hero-tagline">Private investing and independent advisory.</p>
           <p className="hero-intro">
-            I started in investment banking and have been investing my own capital across digital
-            assets and frontier technology since 2013. Alongside my portfolio, I work with a small
-            number of family offices, funds and founders on private-market research and special
-            situations.
+            I&rsquo;ve invested my own capital in digital assets and frontier technology since 2013.
+            I also work with a small number of family offices, funds and founders on private
+            markets and special situations.
           </p>
           <div className="hero-links">
             <Link href="/advisory" className="explore-link">
@@ -74,44 +82,55 @@ export default function OceanHome() {
         </div>
       </section>
 
-      <section className="about-section content-width" id="help" aria-labelledby="help-heading">
-        <p className="eyebrow">01 / HOW I CAN HELP</p>
-        <div className="about-body">
-          <h2 id="help-heading">
-            How I can <em>help.</em>
-          </h2>
-          <div className="help-list">
-            {services.map((service) => (
-              <Link className="help-item" href="/advisory" key={service.title}>
-                <h3>
-                  {service.title} <span aria-hidden="true">↗</span>
-                </h3>
-                <p>{service.description}</p>
-              </Link>
-            ))}
-          </div>
+      <section className="proof-strip content-width" aria-labelledby="proof-heading">
+        <h2 id="proof-heading" className="eyebrow">
+          BACKED EARLY
+        </h2>
+        <ul className="proof-list">
+          {earlyBacker.map((item) => (
+            <li key={item.name}>
+              <span className="proof-year">{item.year}</span>
+              <span className="proof-name">{item.name}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="home-section content-width" id="help" aria-labelledby="help-heading">
+        <h2 id="help-heading" className="eyebrow">
+          01 / HOW I CAN HELP
+        </h2>
+        <div className="help-grid">
+          {services.map((service) => (
+            <Link className="help-card" href="/advisory" key={service.title}>
+              <h3>
+                {service.title}&nbsp;<span aria-hidden="true">↗</span>
+              </h3>
+              <p>{service.description}</p>
+            </Link>
+          ))}
         </div>
       </section>
 
       <section
-        className="about-section content-width"
+        className="home-section content-width"
         id="background"
         aria-labelledby="background-heading"
       >
-        <p className="eyebrow">02 / BACKGROUND</p>
-        <div className="about-body">
-          <h2 id="background-heading">
-            Getting there <em>early.</em>
+        <div className="split">
+          <h2 id="background-heading" className="eyebrow">
+            02 / BACKGROUND
           </h2>
           <div className="about-copy">
             <p>
-              I bought my first bitcoin in 2013 while working at Diageo in Sydney. From 2015 I
-              started backing specialist investment managers at inception: Numerai (2015),
-              Polychain Capital (2016), 1kx (2017) and later Bankless Ventures (2022). In 2020 I
-              helped establish Flamingo DAO and left corporate work to invest full time. Alongside
-              funds, I hold private positions across decentralised AI (Pluralis, Prime Intellect),
-              physical AI (Prometheus, Apptronik, Figure), space manufacturing (Varda) and nuclear
-              power (Aalo Atomics).
+              I bought my first bitcoin in 2013 while working at Diageo in Sydney, and two years
+              later started backing specialist investment managers at inception. In 2020 I helped
+              establish Flamingo DAO and left corporate work to invest full time.
+            </p>
+            <p>
+              Alongside funds, I hold private positions across decentralised AI (Pluralis, Prime
+              Intellect), physical AI (Prometheus, Apptronik, Figure), space manufacturing (Varda)
+              and nuclear power (Aalo Atomics).
             </p>
             <Link className="text-link" href="/investments">
               All investments <span aria-hidden="true">↗</span>
@@ -121,16 +140,13 @@ export default function OceanHome() {
       </section>
 
       <section
-        className="writing-section content-width"
+        className="home-section content-width"
         id="writing"
         aria-labelledby="writing-heading"
       >
-        <div className="section-top">
-          <p className="eyebrow">03 / RECENT WRITING</p>
-        </div>
         <div className="section-heading">
-          <h2 id="writing-heading">
-            Recent <em>writing.</em>
+          <h2 id="writing-heading" className="eyebrow">
+            03 / RECENT WRITING
           </h2>
           <Link className="text-link" href="/writing">
             All writing <span aria-hidden="true">↗</span>
@@ -156,21 +172,30 @@ export default function OceanHome() {
         </div>
       </section>
 
-      <section className="about-section content-width" id="about" aria-labelledby="about-heading">
-        <p className="eyebrow">04 / A LITTLE CONTEXT</p>
-        <div className="about-body">
-          <h2 id="about-heading">
-            Based in <em>Manly.</em>
+      <section className="home-section content-width" id="about" aria-labelledby="about-heading">
+        <div className="split">
+          <h2 id="about-heading" className="eyebrow">
+            04 / A LITTLE CONTEXT
           </h2>
-          <div className="about-copy">
-            <p>
-              I&rsquo;m Chris Cable, based in Manly, Sydney. I build most of my own AI research
-              tools, partly for speed and mostly because running models on real work is the
-              easiest way to see what actually holds up.
-            </p>
-            <Link className="text-link" href="/about">
-              More about me <span aria-hidden="true">↗</span>
-            </Link>
+          <div className="context">
+            <div className="context-photo">
+              <Image
+                src="/images/headshot.png"
+                alt="Chris Cable"
+                fill
+                sizes="120px"
+                className="object-cover"
+              />
+            </div>
+            <div className="about-copy">
+              <p>
+                I live in Manly with my family. Most mornings start with kettlebells alongside the
+                kids, and the best weekends end with a line in the water off Little Manly Point.
+              </p>
+              <Link className="text-link" href="/about">
+                More about me <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
