@@ -123,15 +123,22 @@ export default function OceanHome() {
           </h2>
           <div className="about-copy">
             <p>
-              My first bitcoin, in 2013, meant paying cash into a stranger&rsquo;s bank account and
-              hoping the coins turned up. They did. From 2015 I was one of the first LPs in a
-              handful of new funds, and in 2020 I helped establish Flamingo DAO and left corporate
-              work to invest full time.
+              I found bitcoin one evening in 2013 and was still reading forums at 3am. The idea of
+              money run by an algorithm, and truly owned by the person holding it, has stayed with
+              me ever since. Buying my first coins meant paying cash into a stranger&rsquo;s bank
+              account and hoping they&rsquo;d turn up. They did.
             </p>
             <p>
-              Alongside funds, I hold private positions across decentralised AI (Pluralis, Prime
-              Intellect), physical AI (Prometheus, Apptronik, Figure), space manufacturing (Varda)
-              and nuclear power (Aalo Atomics).
+              Since then I&rsquo;ve been one of the first LPs in a handful of new funds, helped start
+              Flamingo DAO, and been through enough cycles to know what the way down feels like. One
+              of my favourite trades was buying Solana at $12, after most people had given up on it,
+              and watching it slowly grind back. By 2020 I was spending so much of my time investing
+              that I left Diageo to do it full time.
+            </p>
+            <p>
+              That curiosity has since spread into AI, robotics, space and nuclear, through
+              companies like Pluralis, Varda and Aalo Atomics. If you&rsquo;re looking at something
+              early and want someone who&rsquo;s been there a few times, I&rsquo;d be glad to help.
             </p>
             <Link className="text-link" href="/investments">
               All investments <span aria-hidden="true">↗</span>
