@@ -15,9 +15,9 @@ export const siteIdentityStructuredData = {
       name: 'Chris Cable',
       url: `${SITE_URL}/about`,
       image: `${SITE_URL}/images/headshot.png`,
-      jobTitle: 'Independent investor',
+      jobTitle: 'Private investor and independent adviser',
       description:
-        'Independent investor based in Sydney, focused on technological shifts across AI, crypto and frontier science.',
+        'Private investor and independent adviser based in Sydney, investing across digital assets and frontier technology since 2013.',
       homeLocation: {
         '@type': 'Place',
         name: 'Sydney, Australia',
@@ -37,9 +37,9 @@ export const siteIdentityStructuredData = {
       '@id': structuredDataIds.organization,
       name: 'Cable Capital',
       url: SITE_URL,
-      email: 'info@cable.capital',
+      email: 'chris@cable.capital',
       description:
-        'An independent investment and research practice focused on AI, crypto and frontier science.',
+        'Private investing and independent advisory: private-market research and special situations for family offices, funds and founders.',
       founder: { '@id': structuredDataIds.person },
     },
     {
@@ -61,7 +61,7 @@ export const profilePageStructuredData = {
   url: `${SITE_URL}/about`,
   name: 'Chris Cable',
   description:
-    'Chris Cable is an independent investor based in Sydney, focused on AI, crypto and frontier science.',
+    'Chris Cable is a private investor and independent adviser based in Sydney, investing across digital assets and frontier technology since 2013.',
   mainEntity: { '@id': structuredDataIds.person },
   isPartOf: { '@id': structuredDataIds.website },
   inLanguage: 'en-AU',

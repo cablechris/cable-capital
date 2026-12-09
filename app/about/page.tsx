@@ -6,7 +6,7 @@ import V2Shell from '../v2/V2Shell'
 
 export const metadata = {
   title: 'About',
-  description: 'Chris Cable: investor, operator and father based in Sydney. AI, crypto, frontier science, the barbell philosophy, and time on the water.',
+  description: 'Chris Cable: private investor and independent adviser based in Sydney. AI, digital assets, frontier technology, the barbell philosophy, and time on the water.',
 }
 
 export default function About() {
@@ -19,7 +19,7 @@ export default function About() {
           <Image src="/images/headshot.png" alt="Chris Cable" fill priority sizes="(max-width: 767px) 160px, 192px" className="object-cover" style={{ filter: 'grayscale(100%) contrast(1.05)' }} />
         </div>
         <h1 className="v2-serif text-5xl mb-8">Chris Cable</h1>
-        <p className="about-intro">Investor, operator, father. Based in Sydney, drawn to AI, crypto and frontier science.</p>
+        <p className="about-intro">Private investor and independent adviser, based in Sydney.</p>
         <div className="about-prose">
           <p>I began my career in investment banking as an equity analyst, before moving to New York to lead insights and analytics at Diageo. That path gave me a grounding in both financial analysis and the day-to-day decisions that shape a business.</p>
           <p>Investing has been the thread throughout. I became interested in Bitcoin in 2013, began backing emerging alternative managers in 2015 and, since 2020, have managed a private portfolio across funds and direct investments.</p>
@@ -44,7 +44,7 @@ export default function About() {
           <p className="about-label">Good conversations</p>
           <h2 id="conversation-heading">Compare notes.</h2>
           <div className="about-prose"><p>I&rsquo;m always interested in meeting founders and builders, fellow investors, and researchers working on questions that deserve more attention. If something here overlaps with your work, or you see it differently, I&rsquo;d enjoy hearing from you.</p></div>
-          <a className="about-inline-link" href="mailto:info@cable.capital">Say hello <span aria-hidden="true">↗</span></a>
+          <a className="about-inline-link" href="mailto:chris@cable.capital">Say hello <span aria-hidden="true">↗</span></a>
           <div><Link className="about-inline-link" href="/advisory">Advisory <span aria-hidden="true">↗</span></Link></div>
         </section>
       </div>

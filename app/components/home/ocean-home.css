@@ -783,3 +783,80 @@ html:has(.cable-home) {
   .cable-home .row-meta .row-tag { display: inline; text-align: left; }
   .cable-home .row-arrow { grid-column: 3; grid-row: 1; }
 }
+
+/* Homepage refresh (Dec 2026): tagline, intro, two hero links and the help list. */
+.cable-home .hero-tagline {
+  font-family: var(--font-serif-site), Georgia, serif;
+  font-style: italic;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #c9eadb;
+  margin: 0 0 18px;
+}
+.cable-home .hero-intro {
+  max-width: 46ch;
+}
+.cable-home .hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+}
+.cable-home .explore-link-quiet {
+  border-bottom-color: transparent;
+  color: #acbdc0;
+}
+.cable-home .explore-link-quiet:hover {
+  color: #d1e5dc;
+  border-bottom-color: #a4c5ba66;
+}
+.cable-home .help-list {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid #233035;
+}
+.cable-home .help-item {
+  display: block;
+  padding: 26px 0 28px;
+  border-bottom: 1px solid #233035;
+  transition: color 0.3s;
+}
+.cable-home .help-item h3 {
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: -0.5px;
+  margin: 0 0 10px;
+  color: #d4dedc;
+}
+.cable-home .help-item h3 span {
+  font-size: 0.75em;
+  color: #8db8aa;
+  margin-left: 6px;
+}
+.cable-home .help-item:hover h3 {
+  color: #bdecd8;
+}
+.cable-home .help-item p {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #afbec2;
+  margin: 0;
+}
+@media (max-width: 600px) {
+  .cable-home .hero-copy {
+    top: 18%;
+    right: 8%;
+  }
+  .cable-home .hero-tagline {
+    font-size: 20px;
+  }
+  .cable-home .hero-intro {
+    font-size: 15px;
+  }
+  .cable-home .hero-links {
+    gap: 24px;
+  }
+  .cable-home .help-item h3 {
+    font-size: 21px;
+  }
+}

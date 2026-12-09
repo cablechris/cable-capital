@@ -19,7 +19,7 @@ export interface ArchiveEntry {
   deck: string
   /** Longer summary used for the RSS feed. */
   description: string
-  /** Verdict / conviction badge, where one applies. */
+  /** Verdict badge. No longer shown on the site (Dec 2026); kept optional for compatibility. */
   status?: ArchiveStatus
   /** ISO date (YYYY-MM-DD), month-precision. Drives sort + feed pubDate. */
   date: string
@@ -36,7 +36,6 @@ export const archive: ArchiveEntry[] = [
     deck: 'Electric fields for seeds. I passed once; now I think it is a mine-rehabilitation business first, with a long option on bioelectricity.',
     description:
       'STARTER. Rainstick treats seeds with tuned electric fields. I passed earlier in the year on the moat. The case that changed my mind is native-species mine rehabilitation, where the science is strongest, nobody else is competing and Rio Tinto is in a multi-year pilot. Agriculture and a predictive bioelectric model are upside.',
-    status: 'STARTER',
     date: '2026-12-07',
     displayDate: 'Dec 2026',
   },
@@ -48,7 +47,6 @@ export const archive: ArchiveEntry[] = [
     deck: 'Enterprise data agents face a hard test: make fragmented systems useful without becoming a services business.',
     description:
       'A starter-sized venture bet on an enterprise ontology layer, with strategic acquisition as the return path. Growth is strong but expected to moderate; the test is whether TextQL becomes more valuable to a buyer than to build internally.',
-    status: 'STARTER',
     date: '2026-10-06',
     displayDate: 'Oct 2026',
   },
@@ -70,7 +68,6 @@ export const archive: ArchiveEntry[] = [
     deck: 'A wave-powered ocean data center Thiel just backed. The platform may be worth building; the cargo it carries is racing to zero.',
     description:
       'PASS. A wave-powered ocean data center Thiel just backed near USD 1B, offered at USD 1.7B pre. The platform may be worth building; the compute business on the label is its weakest asset, and the cargo it carries is racing to zero.',
-    status: 'PASS',
     date: '2026-07-01',
     displayDate: 'Jul 2026',
   },
@@ -81,7 +78,6 @@ export const archive: ArchiveEntry[] = [
     title: 'Photonic Interconnect',
     deck: 'Light as the structural successor to copper in AI scale-up.',
     description: 'Light as the structural successor to copper in AI scale-up.',
-    status: 'Active conviction',
     date: '2026-05-01',
     displayDate: 'May 2026',
   },
@@ -93,7 +89,6 @@ export const archive: ArchiveEntry[] = [
     deck: 'They built the customer before they built the network. The token buys itself with 100% of network revenue. The API has not opened yet.',
     description:
       'STARTER. Dolphin built its customer before it built its network. Uncensored models power Venice for three million users; the token spends 100% of network revenue buying POD on the open market. The API opening is the whole trade.',
-    status: 'STARTER',
     date: '2026-07-13',
     displayDate: 'Updated Jul 2026',
   },
@@ -127,7 +122,6 @@ export const archive: ArchiveEntry[] = [
     deck: 'A dual-token AI protocol — VVV for ownership, DIEM for compute — built for autonomous agents, not humans.',
     description:
       'Active conviction. Venice separates the value of the network (VVV) from the price of compute (DIEM), inoculating it against the margin compression collapsing the centralized AI stack. The bet is that the next wave of inference demand comes from agents, and that decentralized, uncensored infrastructure is the only place it can run.',
-    status: 'Active conviction',
     date: '2025-11-01',
     displayDate: 'Nov 2025',
   },

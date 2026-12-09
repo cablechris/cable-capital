@@ -48,11 +48,11 @@ export default function EssayPage({ params }: PageProps) {
       />
       <article className="max-w-[720px] mx-auto px-6 lg:px-10 pt-32 lg:pt-40 pb-28">
         <Link
-          href="/research"
+          href="/writing"
           className="v2-mono text-[11px] tracking-[0.22em] uppercase v2-link-underline pb-1"
           style={{ color: 'var(--v2-oxblood)' }}
         >
-          &larr; Other research &amp; writing
+          &larr; Writing
         </Link>
 
         <div className="mt-10">

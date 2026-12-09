@@ -7,44 +7,39 @@ export const metadata = {
   description: 'How I invest around technological shifts through specialist funds and high-conviction direct investments, alongside a selected investment record.',
 }
 
-type LogoItem = { name: string; href?: string; src?: string; alt?: string }
+type LogoItem = { name: string; href?: string; src?: string; alt?: string; note?: string }
 
 const selectedRecord = [
   { year: '2013', name: 'Bitcoin', role: 'Initial investment' },
-  { year: '2015', name: 'Numerai', role: 'Seeded' },
-  { year: '2016', name: 'Polychain Capital', role: 'Seeded' },
-  { year: '2017', name: '1kx', role: 'Seeded' },
+  { year: '2015', name: 'Numerai', role: 'Backed at inception' },
+  { year: '2016', name: 'Polychain Capital', role: 'Backed at inception' },
+  { year: '2017', name: '1kx', role: 'Backed at inception' },
   { year: '2020', name: 'Flamingo DAO', role: 'Helped establish' },
-  { year: '2022', name: 'Bankless Ventures', role: 'Seeded' },
+  { year: '2022', name: 'Bankless Ventures', role: 'Backed at inception' },
 ]
 
-const logos: { funds: LogoItem[]; daos: LogoItem[]; venture: LogoItem[] } = {
+const logos: { funds: LogoItem[]; companies: LogoItem[] } = {
   funds: [
     { href: 'https://numer.ai/', src: '/assets/logos/numerai.png', alt: 'Numerai logo', name: 'Numerai' },
     { href: 'https://polychain.capital/', src: '/assets/logos/Polychain.png', alt: 'Polychain Capital logo', name: 'Polychain' },
     { href: 'https://1kx.capital/', name: '1kx' },
     { href: 'https://bankless.ventures/', src: '/assets/logos/banklessventures.png', alt: 'Bankless Ventures logo', name: 'Bankless Ventures' },
     { href: 'https://ox.partners/', src: '/assets/logos/0xpartners.png', alt: 'Ox Partners logo', name: 'Ox Partners' },
-  ],
-  daos: [
-    { href: 'https://zerodao.io/', src: '/assets/logos/zerodao.png', alt: 'ZeroDAO logo', name: 'ZeroDAO' },
     { href: 'https://flamingodao.xyz/', src: '/assets/logos/flamingo.png', alt: 'Flamingo DAO logo', name: 'Flamingo DAO' },
-    { href: 'https://readyplayerdao.xyz/', src: '/assets/logos/readyplayer.png', alt: 'Ready Player DAO logo', name: 'Ready Player DAO' },
-    { href: 'https://neondao.xyz/', src: '/assets/logos/neon.png', alt: 'NEON DAO logo', name: 'NEON DAO' },
-    { href: 'https://darkhorsedao.xyz/', src: '/assets/logos/darkhorse.png', alt: 'Dark Horse DAO logo', name: 'Dark Horse DAO' },
-    { href: 'https://spaceshipdao.xyz/', src: '/assets/logos/spaceship.png', alt: 'Spaceship DAO logo', name: 'Spaceship DAO' },
   ],
   // Logos to be added per-company: drop a PNG in /public/assets/logos and set
   // `src` (+ `href`). Until then each tile renders the name as a wordmark.
-  venture: [
-    { name: 'Innerworks', href: 'https://innerworks.me/' },
+  companies: [
+    { name: 'Pluralis', href: 'https://pluralis.ai/', note: 'Decentralised AI' },
+    { name: 'Prime Intellect', href: 'https://www.primeintellect.ai/', note: 'Decentralised AI' },
+    { name: 'Prometheus', note: 'Jeff Bezos’s physical AI company' },
+    { name: 'Apptronik', href: 'https://apptronik.com/', note: 'Humanoid robotics' },
+    { name: 'Figure', href: 'https://www.figure.ai/', note: 'Humanoid robotics' },
+    { name: 'Varda', href: 'https://www.varda.com/', note: 'Space manufacturing' },
+    { name: 'Aalo Atomics', href: 'https://aalo.com/', note: 'Nuclear power' },
     { name: 'General Tensor', href: 'https://www.generaltensor.io/' },
+    { name: 'Innerworks', href: 'https://innerworks.me/' },
     { name: 'Sourceful', href: 'https://srcful.io/' },
-    { name: 'Pluralis', href: 'https://pluralis.ai/' },
-    { name: 'Aalo', href: 'https://aalo.com/' },
-    { name: 'Apptronik', href: 'https://apptronik.com/' },
-    { name: 'Varda', href: 'https://www.varda.com/' },
-    { name: 'Prometheus' },
   ],
 }
 
@@ -67,11 +62,18 @@ function Tile({ item }: { item: LogoItem }) {
       </span>
     </>
   ) : (
-    <span
-      className="investment-wordmark v2-serif text-center px-3"
-      style={{ fontSize: 'clamp(1.1rem, 2.2vw, 1.6rem)', letterSpacing: '-0.01em', color: 'var(--v2-ink-2)' }}
-    >
-      {item.name}
+    <span className="investment-wordmark flex flex-col items-center gap-2 px-3 text-center">
+      <span
+        className="v2-serif"
+        style={{ fontSize: 'clamp(1.1rem, 2.2vw, 1.6rem)', letterSpacing: '-0.01em', color: 'var(--v2-ink-2)' }}
+      >
+        {item.name}
+      </span>
+      {item.note && (
+        <span className="v2-mono text-[10px] tracking-[0.14em] uppercase" style={{ color: 'var(--v2-ink-3)' }}>
+          {item.note}
+        </span>
+      )}
     </span>
   )
 
@@ -133,7 +135,7 @@ export default function Investments() {
             Selected investments
           </div>
           <p className="text-[16px] leading-[1.7] lg:col-span-9 max-w-[58ch]" style={{ color: 'var(--v2-ink-3)' }}>
-            Funds I helped seed, DAOs I was a founding member of, and early venture bets.
+            Funds I backed at inception, a DAO I helped establish, and private company positions.
           </p>
         </div>
 
@@ -166,28 +168,20 @@ export default function Investments() {
           </div>
         </section>
 
-        {/* Funds */}
+        {/* Funds and DAOs */}
         <section className="mb-16">
           <div className="v2-mono text-[11px] tracking-[0.22em] uppercase mb-6" style={{ color: 'var(--v2-ink-4)' }}>
-            Funds
+            Funds and DAOs
           </div>
           <LogoGrid items={logos.funds} />
         </section>
 
-        {/* DAOs */}
-        <section className="mb-16">
-          <div className="v2-mono text-[11px] tracking-[0.22em] uppercase mb-6" style={{ color: 'var(--v2-ink-4)' }}>
-            DAOs
-          </div>
-          <LogoGrid items={logos.daos} />
-        </section>
-
-        {/* Venture bets */}
+        {/* Private companies */}
         <section>
           <div className="v2-mono text-[11px] tracking-[0.22em] uppercase mb-6" style={{ color: 'var(--v2-ink-4)' }}>
-            Venture bets
+            Private companies
           </div>
-          <LogoGrid items={logos.venture} />
+          <LogoGrid items={logos.companies} />
         </section>
         <Link className="about-inline-link" href="/advisory">
           Advisory <span aria-hidden="true">↗</span>

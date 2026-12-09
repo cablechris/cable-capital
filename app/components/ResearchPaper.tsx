@@ -391,7 +391,7 @@ python main.py`}
                        className={styles.link}
                        target="_blank"
                        rel="noopener noreferrer">GitHub Repository</a> | 
-                    <a href="mailto:info@cable.capital" className={styles.link}>Contact</a>
+                    <a href="mailto:chris@cable.capital" className={styles.link}>Contact</a>
                   </p>
                 </footer>
               </div>

@@ -44,7 +44,7 @@ export default function Ocean() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const playingRef = useRef(true);
 
-  const [available, setAvailable] = useState(true);
+  const [, setAvailable] = useState(true);
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
@@ -191,13 +191,6 @@ export default function Ocean() {
       <div className="ocean-wrap">
         <canvas ref={canvasRef} className="ocean-canvas" aria-hidden="true" />
       </div>
-      {available && (
-        <>
-          <div className="ocean-invitation" aria-hidden="true">
-            LET YOUR CURIOSITY DRIFT
-          </div>
-        </>
-      )}
     </>
   );
 }

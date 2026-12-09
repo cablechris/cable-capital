@@ -43,7 +43,6 @@ export default function PhotonicInterconnectPage() {
           <div className="byline">
             <div>Author<span>Chris Cable</span></div>
             <div>Vehicle<span>CPC Consulting LLC</span></div>
-            <div>Status<span>Active conviction</span></div>
             <div>Horizon<span>18 – 36 months</span></div>
           </div>
         </header>

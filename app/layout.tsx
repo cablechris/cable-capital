@@ -9,17 +9,17 @@ import "./globals.css"
 export const metadata = {
   metadataBase: new URL('https://cable.capital'),
   title: {
-    default: 'Cable Capital',
+    default: 'Cable Capital · Private investing and independent advisory',
     template: '%s · Cable Capital',
   },
-  description: "A working archive of key ideas and theses. Deal memos and original research from the edges of AI, crypto, and frontier science.",
+  description: "Private investing and independent advisory. Chris Cable works with a small number of family offices, funds and founders on private-market research and special situations.",
   icons: {
     icon: '/favicon.svg',
     apple: '/favicon.svg',
   },
   openGraph: {
-    title: "Cable Capital",
-    description: "A working archive of key ideas and theses. Deal memos and original research from the edges of AI, crypto, and frontier science.",
+    title: "Cable Capital · Private investing and independent advisory",
+    description: "Private investing and independent advisory. Chris Cable works with a small number of family offices, funds and founders on private-market research and special situations.",
     url: "https://cable.capital",
     siteName: "Cable Capital",
     locale: "en_AU",
@@ -27,8 +27,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cable Capital",
-    description: "A working archive of key ideas and theses. Deal memos and original research from the edges of AI, crypto, and frontier science.",
+    title: "Cable Capital · Private investing and independent advisory",
+    description: "Private investing and independent advisory. Chris Cable works with a small number of family offices, funds and founders on private-market research and special situations.",
     creator: "@cablechris",
   },
 }
