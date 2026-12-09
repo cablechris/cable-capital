@@ -10,12 +10,13 @@ export const metadata = {
 type LogoItem = { name: string; href?: string; src?: string; alt?: string; note?: string }
 
 const selectedRecord = [
-  { year: '2013', name: 'Bitcoin', role: 'Initial investment' },
-  { year: '2015', name: 'Numerai', role: 'Backed at inception' },
-  { year: '2016', name: 'Polychain Capital', role: 'Backed at inception' },
-  { year: '2019', name: 'Ox Partners', role: 'Backed at inception' },
-  { year: '2020', name: 'Flamingo DAO', role: 'Helped establish' },
-  { year: '2022', name: 'Bankless Ventures', role: 'Backed at inception' },
+  { year: '2013', name: 'Bitcoin', role: 'First purchase', story: 'Buying it meant paying cash into a stranger\u2019s bank account and waiting for him to send me coins he\u2019d mined. I later moved them to Mt Gox and sold before it collapsed, which was luck more than anything.' },
+  { year: '2015', name: 'Numerai', role: 'One of the first LPs', story: 'I was hooked the moment I heard Richard Craib\u2019s idea: a hedge fund run on predictions from thousands of anonymous data scientists. It sounded like science fiction, and Richard was clearly brilliant.' },
+  { year: '2016', name: 'Polychain Capital', role: 'One of the first LPs', story: 'Olaf Carlson-Wee, Coinbase\u2019s first employee, was leaving to start a fund just for crypto, at a time when holding it safely was hard. I read his undergrad thesis on bitcoin, spoke with him and made one of his first commitments, which was a big amount for me then.' },
+  { year: '2019', name: 'Ox Partners', role: 'One of the first LPs', story: 'A market-neutral DeFi fund, back when DeFi was still mostly an experiment.' },
+  { year: '2020', name: 'Flamingo DAO', role: 'Helped establish', story: 'I\u2019d been fascinated by how DAOs could govern themselves, so when I heard an NFT DAO was forming I helped organise it, and brought in Union Square Ventures, Thrive and Polychain as members.' },
+  { year: '2022', name: 'Bankless Ventures', role: 'One of the first LPs', story: 'I\u2019d got to know the Bankless team and knew Ben from an earlier venture. With the podcast behind them, I figured they\u2019d see great deals early.' },
+  { year: '2024', name: 'Pluralis', role: 'Early investor', story: 'When I met Alexander Long, Pluralis was a single white paper on training AI models across lots of computers at once. I loved the idea and invested early.' },
 ]
 
 const logos: { funds: LogoItem[]; companies: LogoItem[] } = {
@@ -134,7 +135,7 @@ export default function Investments() {
             Selected investments
           </div>
           <p className="text-[16px] leading-[1.7] lg:col-span-9 max-w-[58ch]" style={{ color: 'var(--v2-ink-3)' }}>
-            Funds I backed at inception, a DAO I helped establish, and private company positions.
+            Funds where I was one of the first LPs, a DAO I helped establish, and private companies I hold directly or through SPVs.
           </p>
         </div>
 
@@ -159,12 +160,20 @@ export default function Investments() {
                 <span className="v2-serif text-[20px]" style={{ color: 'var(--v2-ink)' }}>
                   {item.name}
                 </span>
-                <span className="col-start-2 md:col-start-3 text-[14px]" style={{ color: 'var(--v2-ink-3)' }}>
+                <span className="col-start-2 md:col-start-3 text-[13px] uppercase tracking-[0.08em]" style={{ color: 'var(--v2-ink-3)' }}>
                   {item.role}
                 </span>
+                <p className="col-start-2 md:col-span-2 text-[16px] leading-[1.7] mt-2 max-w-[70ch]" style={{ color: 'var(--v2-ink-2)' }}>
+                  {item.story}
+                </p>
               </div>
             ))}
           </div>
+          <p className="mt-8 text-[16px] leading-[1.7] max-w-[70ch]" style={{ color: 'var(--v2-ink-2)' }}>
+            I&rsquo;ve passed on plenty too, and I write those up as carefully as the ones I back.
+            The one I regret most is Anthropic at $350bn.{' '}
+            <Link className="about-inline-link" href="/writing">Read the memos <span aria-hidden="true">↗</span></Link>
+          </p>
         </section>
 
         {/* Funds and DAOs */}

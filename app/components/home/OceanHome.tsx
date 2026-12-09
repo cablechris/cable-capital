@@ -45,7 +45,7 @@ const services = [
   {
     title: "Special situations and restructuring",
     description:
-      "For protocols, funds and holders dealing with token-to-equity mismatches, stranded cap tables or messy illiquid books.",
+      "For crypto teams and holders whose token, equity and business have drifted apart. I helped Derive work through its move from Lyra.",
   },
 ];
 
@@ -62,14 +62,14 @@ export default function OceanHome() {
         <div className="hero-copy hero-copy-v2">
           <p className="hero-kicker">CABLE CAPITAL · SYDNEY</p>
           <h1 className="hero-statement">
-            Private investing&nbsp;and
+            I like finding things
             <br />
-            <em>independent advisory.</em>
+            <em>before they&rsquo;re obvious.</em>
           </h1>
           <p className="hero-intro">
-            I&rsquo;ve invested my own capital in digital assets and frontier technology since 2013.
-            I also work with a small number of family offices, funds and founders on private
-            markets and special situations.
+            I&rsquo;ve invested in crypto and AI since 2013, often as one of the first backers of
+            new funds and companies. These days I also work hands-on with a small number of family
+            offices, funds and crypto teams on private markets and special situations.
           </p>
           <div className="hero-links">
             <Link href="/advisory" className="explore-link">
@@ -84,7 +84,7 @@ export default function OceanHome() {
 
       <section className="proof-strip content-width" aria-labelledby="proof-heading">
         <h2 id="proof-heading" className="eyebrow">
-          FUNDS AND DAOS SEEDED
+          AMONG THE FIRST BACKERS
         </h2>
         <ul className="proof-list">
           {earlyBacker.map((item) => (
@@ -123,9 +123,10 @@ export default function OceanHome() {
           </h2>
           <div className="about-copy">
             <p>
-              I bought my first bitcoin in 2013 while working at Diageo in Sydney, and two years
-              later started backing specialist investment managers at inception. In 2020 I helped
-              establish Flamingo DAO and left corporate work to invest full time.
+              My first bitcoin, in 2013, meant paying cash into a stranger&rsquo;s bank account and
+              hoping the coins turned up. They did. From 2015 I was one of the first LPs in a
+              handful of new funds, and in 2020 I helped establish Flamingo DAO and left corporate
+              work to invest full time.
             </p>
             <p>
               Alongside funds, I hold private positions across decentralised AI (Pluralis, Prime

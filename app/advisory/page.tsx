@@ -69,7 +69,7 @@ export default function Advisory() {
               outside is difficult.
             </p>
             <p>
-              Having backed managers like Numerai, Polychain, Ox Partners and Bankless early, and invested
+              Having been one of the first LPs in Numerai, Polychain, Ox Partners and Bankless Ventures, and invested
               privately across AI, robotics, space and nuclear, I work with a small number of
               allocators on three things:
             </p>
@@ -99,6 +99,10 @@ export default function Advisory() {
               alongside founders, boards, holders and legal counsel to model the realistic
               options, map secondary or wind-down paths, and structure a plan both sides can clear.
             </p>
+            <p>
+              I helped Derive work through its move from Lyra, and most recently scoped a
+              restructuring for a large crypto infrastructure protocol.
+            </p>
           </div>
         </section>
 
@@ -108,7 +112,8 @@ export default function Advisory() {
             <p>
               Most engagements start with a single fixed-scope question, like whether a manager
               you&rsquo;re weighing up is worth backing, or what a deal&rsquo;s terms really give
-              you. They move to a monthly retainer only if ongoing coverage makes sense.
+              you. They can run anywhere from a couple of weeks to a couple of years, as long as the
+              work needs, and I stay hands-on throughout.
             </p>
             <p>I work with a small number of clients at a time.</p>
           </div>
