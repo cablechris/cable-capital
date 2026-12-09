@@ -6,8 +6,7 @@ const BASE = 'https://cable.capital'
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     '/',
-    '/thesis',
-    '/research',
+    '/writing',
     '/investments',
     '/advisory',
     '/barbell',

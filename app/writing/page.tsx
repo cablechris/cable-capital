@@ -4,12 +4,13 @@ import { archive, ArchiveType } from '../data/archive'
 import { posts } from '../data/posts'
 
 export const metadata = {
-  title: 'Other research & writing',
+  title: 'Writing',
   description:
-    'Everything outside the theses and memos: original research at the frontier, longer-form essays, and the barbell manifesto that anchors the whole thing.',
+    'Investment memos, theses, original research and essays by Chris Cable, across AI, digital assets and frontier technology.',
+  alternates: { canonical: '/writing' },
 }
 
-type ResearchRow = {
+type WritingRow = {
   key: string
   href: string
   type: ArchiveType
@@ -32,20 +33,21 @@ function monthYear(d: Date): string {
   return d.toLocaleString('en-US', { month: 'short', year: 'numeric' })
 }
 
-export default function ResearchAndWritingPage() {
-  const fromArchive: ResearchRow[] = archive
-    .filter((e) => e.type === 'Research' || e.type === 'Manifesto')
-    .map((e) => ({
-      key: e.slug,
-      href: e.href,
-      type: e.type,
-      title: e.title,
-      deck: e.deck,
-      date: e.date,
-      displayDate: e.displayDate,
-    }))
+const typeLabel = (t: ArchiveType) =>
+  t === 'Memo' ? 'Investment memo' : t === 'Thesis' ? 'Investment thesis' : t
 
-  const barbell: ResearchRow = {
+export default function WritingPage() {
+  const fromArchive: WritingRow[] = archive.map((e) => ({
+    key: e.slug,
+    href: e.href,
+    type: e.type,
+    title: e.title,
+    deck: e.deck,
+    date: e.date,
+    displayDate: e.displayDate,
+  }))
+
+  const barbell: WritingRow = {
     key: 'barbell',
     href: '/barbell',
     type: 'Manifesto',
@@ -55,27 +57,27 @@ export default function ResearchAndWritingPage() {
     displayDate: 'Nov 2024',
   }
 
-  const fromPosts: ResearchRow[] = posts.map((p) => {
+  const fromPosts: WritingRow[] = posts.map((p) => {
     const d = parseFriendlyDate(p.date)
+    const first = stripHtml(p.content[0])
     return {
       key: `essay-${p.slug}`,
       href: `/blog/${p.slug}`,
       type: 'Essay' as ArchiveType,
       title: p.title,
-      deck: stripHtml(p.content[0]).slice(0, 200) + (stripHtml(p.content[0]).length > 200 ? '…' : ''),
+      deck: first.slice(0, 200) + (first.length > 200 ? '…' : ''),
       date: d.toISOString().slice(0, 10),
       displayDate: monthYear(d),
     }
   })
 
-  const entries: ResearchRow[] = [...fromArchive, barbell, ...fromPosts].sort(
+  const entries: WritingRow[] = [...fromArchive, barbell, ...fromPosts].sort(
     (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime(),
   )
 
   return (
     <V2Shell>
       <div className="max-w-[1080px] mx-auto px-6 lg:px-10 pt-32 lg:pt-40 pb-28">
-        {/* Page header */}
         <div className="pb-12 mb-4" style={{ borderBottom: '1px solid var(--v2-rule-strong)' }}>
           <div className="v2-mono text-[11px] tracking-[0.22em] uppercase mb-5" style={{ color: 'var(--v2-oxblood)' }}>
             The archive
@@ -88,15 +90,14 @@ export default function ResearchAndWritingPage() {
               letterSpacing: '-0.02em',
             }}
           >
-            Other research &amp; writing
+            Writing
           </h1>
           <p className="mt-7 text-[17px] leading-[1.65] max-w-[56ch]" style={{ color: 'var(--v2-ink-2)' }}>
-            Everything outside the theses and memos. Original research at the frontier,
-            longer-form essays, and the manifesto that anchors the whole thing.
+            Investment memos and theses, including the deals I passed on, alongside original
+            research and longer essays. Newest first.
           </p>
         </div>
 
-        {/* List */}
         <div>
           {entries.map((e) => (
             <Link
@@ -107,7 +108,7 @@ export default function ResearchAndWritingPage() {
             >
               <div className="col-span-12 lg:col-span-2 flex lg:block items-baseline gap-4">
                 <span className="v2-mono text-[10px] tracking-[0.18em] uppercase lg:mt-2 lg:block" style={{ color: 'var(--v2-ink-4)' }}>
-                  {e.type}
+                  {typeLabel(e.type)}
                 </span>
                 <time dateTime={e.date} className="archive-date">{e.displayDate}</time>
               </div>

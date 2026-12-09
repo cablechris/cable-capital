@@ -2,7 +2,7 @@ import JsonLd from '../../components/JsonLd'
 import { articleStructuredData } from '../../lib/structured-data'
 import V2Shell from '../../v2/V2Shell'
 
-const title = 'TextQL — STARTER'
+const title = 'TextQL'
 const description =
   'TextQL wants to make fragmented enterprise data useful to AI agents without a migration project. Revenue diligence supports the Frontier investment; the return case is strategic acquisition, with growth expected to moderate.'
 
@@ -34,7 +34,7 @@ export default function TextQLMemo() {
       />
       <main className="max-w-[820px] mx-auto px-6 lg:px-10 pt-32 lg:pt-40 pb-28">
         <div className="v2-mono text-[11px] tracking-[0.22em] uppercase mb-5" style={{ color: 'var(--v2-oxblood)' }}>
-          Investment memo · 6 October 2026 · Starter
+          Investment memo · 6 October 2026
         </div>
         <h1 className="v2-serif" style={{ fontSize: 'clamp(2.75rem, 6vw, 4.5rem)', lineHeight: 1, letterSpacing: '-0.02em' }}>
           TextQL

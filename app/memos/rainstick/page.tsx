@@ -2,7 +2,7 @@ import JsonLd from '../../components/JsonLd'
 import { articleStructuredData } from '../../lib/structured-data'
 import V2Shell from '../../v2/V2Shell'
 
-const title = 'Rainstick: STARTER'
+const title = 'Rainstick'
 const description =
   'A starter position in a Cairns company that treats seeds with tuned electric fields. I passed earlier in the year. I now think it is a mine-rehabilitation business first, with a long-dated option on agriculture and on a working model of bioelectricity.'
 
@@ -34,7 +34,7 @@ export default function RainstickMemo() {
       />
       <main className="max-w-[820px] mx-auto px-6 lg:px-10 pt-32 lg:pt-40 pb-28">
         <div className="v2-mono text-[11px] tracking-[0.22em] uppercase mb-5" style={{ color: 'var(--v2-oxblood)' }}>
-          Investment memo · 7 December 2026 · Starter
+          Investment memo · 7 December 2026
         </div>
         <h1 className="v2-serif" style={{ fontSize: 'clamp(2.75rem, 6vw, 4.5rem)', lineHeight: 1, letterSpacing: '-0.02em' }}>
           Rainstick
@@ -45,11 +45,10 @@ export default function RainstickMemo() {
         <p className="mt-5 text-[16px] leading-[1.75] max-w-[68ch]" style={{ color: 'var(--v2-ink-3)' }}>
           Rainstick, based in Cairns, treats seeds with carefully tuned electric fields to help them germinate and establish. There is no chemistry and no genetic modification, and the treatment uses so little power it could run off a small solar setup. Bioelectricity has been a long-running interest of mine, so I wanted to set down why my view changed, what I think the business really is, and what would prove me wrong.
         </p>
-        <div className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4 py-5" style={{ borderTop: '1px solid var(--v2-rule)', borderBottom: '1px solid var(--v2-rule)' }}>
+        <div className="mt-8 grid grid-cols-2 md:grid-cols-3 gap-4 py-5" style={{ borderTop: '1px solid var(--v2-rule)', borderBottom: '1px solid var(--v2-rule)' }}>
           <Fact label="Stage" value="Pre-Series A" />
           <Fact label="Based" value="Cairns, QLD" />
           <Fact label="Core market" value="Mine rehab" />
-          <Fact label="Position" value="Starter" />
         </div>
 
         <article className="mt-12 space-y-8 text-[16px] leading-[1.8]" style={{ color: 'var(--v2-ink-2)' }}>

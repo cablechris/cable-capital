@@ -13,7 +13,6 @@ export default function PanthalassaMemo() {
 
         <div className="memo-eyebrow">
           Investment Memo
-          <span className="pass">PASS</span>
         </div>
 
         <h1>Panthalassa</h1>
@@ -30,7 +29,6 @@ export default function PanthalassaMemo() {
           <div><dt>Access price</dt><dd>USD 1.7B pre-money</dd></div>
           <div><dt>Stage</dt><dd>Ocean-3 pilot; commercial 2027</dd></div>
           <div><dt>Backer</dt><dd>Founders Fund (since 2018)</dd></div>
-          <div className="verdict"><dt>Verdict</dt><dd>PASS</dd></div>
           <div><dt>Re-review</dt><dd>Ocean-3 delivered-power data</dd></div>
         </dl>
 

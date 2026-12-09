@@ -28,7 +28,7 @@ export async function GET() {
     <title>Cable Capital</title>
     <link>${BASE}/v2</link>
     <atom:link href="${BASE}/feed.xml" rel="self" type="application/rss+xml" />
-    <description>A public reasoning archive. Investment theses, deal memos, and original research, pre-registered before they resolve.</description>
+    <description>Writing from Cable Capital: investment memos, theses and original research by Chris Cable.</description>
     <language>en</language>
 ${body}
   </channel>

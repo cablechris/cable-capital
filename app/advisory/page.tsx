@@ -3,7 +3,7 @@ import V2Shell from '../v2/V2Shell'
 import styles from './page.module.css'
 
 const description =
-  'Independent research, strategy and capital advisory for founders, fund managers and investors. Led by Chris Cable.'
+  'Independent advisory from Chris Cable: emerging manager reviews, deal and SPV terms, frontier tech coverage, and special situations and restructuring for family offices, funds and protocols.'
 
 export const metadata: Metadata = {
   title: 'Advisory',
@@ -21,30 +21,25 @@ export const metadata: Metadata = {
   },
 }
 
-const capabilities = [
+const privateMarkets = [
   {
-    title: 'Strategic research & positioning',
+    title: 'Emerging manager reviews',
     description:
-      'Build the evidence and investment case behind a business, fund or opportunity. From market mapping and commercial diligence to investment theses and investor materials, we help clarify what matters and communicate it convincingly.',
+      'Checking GP track records, fund terms and ecosystem reputation for specialist Fund I and II managers.',
   },
   {
-    title: 'Capital strategy & fundraising',
+    title: 'Deal and SPV terms',
     description:
-      'Determine what capital is needed, who it should come from and how to approach them. We support fundraising preparation, investor identification, introductions and engagement for companies and investment funds.',
+      'Modelling what a secondary, SPV or warrant structure actually gives you once fee layers, carry and liquidation preferences are taken out.',
   },
   {
-    title: 'Partnerships & commercial opportunities',
+    title: 'Ongoing frontier coverage',
     description:
-      'Identify and develop relationships that can change a business\'s trajectory. This can include strategic investors, commercial partners, research institutions and opportunities to enter new markets.',
-  },
-  {
-    title: 'Restructuring & special situations',
-    description:
-      'Work through complex questions of ownership, incentives and liquidity. We evaluate strategic alternatives, develop transaction proposals and coordinate the stakeholders and specialist advisers needed to pursue them.',
+      'A part-time external sounding board across AI infrastructure, robotics, power and digital assets, particularly for Australian allocators looking at US deal flow.',
   },
 ]
 
-const contactHref = 'mailto:info@cable.capital?subject=Advisory%20enquiry'
+const contactHref = 'mailto:chris@cable.capital?subject=Advisory%20enquiry'
 
 export default function Advisory() {
   return (
@@ -53,67 +48,75 @@ export default function Advisory() {
         <header className={styles.hero}>
           <p className={styles.label}>Advisory</p>
           <h1 className={styles.title}>
-            Research.<br />
-            Strategy.<br />
-            <em>Capital.</em>
+            Independent<br />
+            <em>advisory.</em>
           </h1>
           <div className={styles.introduction}>
             <p className={styles.lead}>
-              Cable Capital works with founders, fund managers and investors on questions of
-              growth, capital and ownership.
-            </p>
-            <p>
-              We combine independent research, commercial judgment and established relationships
-              to help clients assess opportunities, make decisions and move them forward.
+              I invest my own capital first and advise selectively. When you work with me, you work
+              with me, not a team behind me.
             </p>
             <a className={styles.contactLink} href={contactHref}>Get in touch</a>
           </div>
         </header>
 
-        <section className={styles.capabilities} aria-labelledby="capabilities-heading">
-          <h2 id="capabilities-heading" className={styles.label}>Where we help</h2>
-          <div className={styles.capabilityGrid}>
-            {capabilities.map(capability => (
-              <div key={capability.title} className={styles.capability}>
-                <h3>{capability.title}</h3>
-                <p>{capability.description}</p>
+        <section className={styles.capabilities} aria-labelledby="private-markets-heading">
+          <h2 id="private-markets-heading" className={styles.label}>Private markets and frontier tech</h2>
+          <div className={styles.prose}>
+            <p>
+              Family offices and allocators see plenty of US AI and digital-asset pitches, but
+              judging a specialist first-time manager or a layered private structure from the
+              outside is difficult.
+            </p>
+            <p>
+              Having backed managers like Numerai, Polychain, 1kx and Bankless early, and invested
+              privately across AI, robotics, space and nuclear, I work with a small number of
+              allocators on three things:
+            </p>
+          </div>
+          <div className={`${styles.capabilityGrid} ${styles.capabilityGridThree}`}>
+            {privateMarkets.map(item => (
+              <div key={item.title} className={styles.capability}>
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
               </div>
             ))}
           </div>
         </section>
 
-        <section className={styles.chapter} aria-labelledby="approach-heading">
-          <h2 id="approach-heading" className={styles.label}>How we work</h2>
+        <section className={styles.chapter} aria-labelledby="special-situations-heading">
+          <h2 id="special-situations-heading" className={styles.label}>Special situations and restructuring</h2>
           <div className={styles.prose}>
             <p>
-              Every engagement starts with a specific question or opportunity. We establish the
-              facts, test the alternatives and agree on a practical course of action.
+              Protocols, funds and private holders often end up with capital structures that no
+              longer match the business underneath: tokens drifting from equity value, stranded cap
+              tables, or drawers full of illiquid SPVs, SAFTs and fund side pockets.
             </p>
             <p>
-              Work can range from a focused research assignment to an ongoing advisory
-              relationship, with direct involvement from Chris Cable throughout.
+              Traditional M&amp;A advisers rarely understand token-holder and DAO dynamics, and
+              crypto-native teams rarely have corporate finance experience. Drawing on an
+              investment banking background and a decade on the holder and DAO side, I work
+              alongside founders, boards, holders and legal counsel to model the realistic
+              options, map secondary or wind-down paths, and structure a plan both sides can clear.
             </p>
           </div>
         </section>
 
-        <section className={styles.chapter} aria-labelledby="perspective-heading">
-          <h2 id="perspective-heading" className={styles.label}>Our perspective</h2>
+        <section className={styles.chapter} aria-labelledby="approach-heading">
+          <h2 id="approach-heading" className={styles.label}>How I work</h2>
           <div className={styles.prose}>
             <p>
-              Cable Capital brings an investor’s perspective to advisory work, with a particular
-              interest in emerging technology and situations where commercial potential is
-              difficult to assess or realise.
+              Most engagements start with a single fixed-scope question, like whether a manager
+              you&rsquo;re weighing up is worth backing, or what a deal&rsquo;s terms really give
+              you. They move to a monthly retainer only if ongoing coverage makes sense.
             </p>
-            <p>
-              We take on a limited number of engagements where our research, judgment and
-              relationships can make a meaningful contribution.
-            </p>
+            <p>I work with a small number of clients at a time.</p>
           </div>
         </section>
 
         <section className={styles.contact} aria-labelledby="advisory-contact-heading">
-          <h2 id="advisory-contact-heading">Have something you’re working through?</h2>
-          <p>Get in touch to discuss a potential engagement.</p>
+          <h2 id="advisory-contact-heading">Have a specific deal or mandate in mind?</h2>
+          <p>Write to me at chris@cable.capital.</p>
           <a className={styles.contactLink} href={contactHref}>Email Chris</a>
         </section>
       </article>

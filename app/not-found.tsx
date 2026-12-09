@@ -23,7 +23,7 @@ export default function NotFound() {
         </p>
         <div className="mt-10 flex gap-8 v2-mono text-[11px] tracking-[0.22em] uppercase" style={{ color: 'var(--v2-ink-3)' }}>
           <Link href="/v2" className="v2-link-underline pb-1">Home</Link>
-          <Link href="/thesis" className="v2-link-underline pb-1">The record</Link>
+          <Link href="/writing" className="v2-link-underline pb-1">Writing</Link>
         </div>
       </div>
     </V2Shell>

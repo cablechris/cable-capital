@@ -18,14 +18,6 @@ export default function DolphinNetworkMemo() {
 
           <div className="meta-bar">
             <div className="meta-item">
-              <span className="label">Stance</span>
-              <span className="value accent">Starter</span>
-            </div>
-            <div className="meta-item">
-              <span className="label">Conviction</span>
-              <span className="value">6 / 10</span>
-            </div>
-            <div className="meta-item">
               <span className="label">Stage</span>
               <span className="value">Post-TGE, pre-API</span>
             </div>

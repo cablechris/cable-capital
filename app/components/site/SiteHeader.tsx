@@ -5,10 +5,9 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 
 const navigation = [
-  { href: '/thesis', label: 'Theses & memos' },
-  { href: '/research', label: 'Research & writing' },
-  { href: '/investments', label: 'Investments' },
   { href: '/advisory', label: 'Advisory' },
+  { href: '/writing', label: 'Writing' },
+  { href: '/investments', label: 'Investments' },
   { href: '/about', label: 'About' },
 ];
 
@@ -33,8 +32,7 @@ export default function SiteHeader({ home = false }: { home?: boolean }) {
   }, [menuOpen]);
 
   const active = (href: string) => {
-    if (href === '/thesis') return /^\/(thesis|memos)(\/|$)/.test(pathname);
-    if (href === '/research') return /^\/(research|papers|blog|barbell)(\/|$)/.test(pathname);
+    if (href === '/writing') return /^\/(writing|thesis|memos|research|papers|blog|barbell)(\/|$)/.test(pathname);
     return pathname === href;
   };
 
@@ -49,7 +47,7 @@ export default function SiteHeader({ home = false }: { home?: boolean }) {
             </Link>
           ))}
         </nav>
-        <a className="site-contact" href="mailto:info@cable.capital">
+        <a className="site-contact" href="mailto:chris@cable.capital">
           Get in touch <span aria-hidden="true">↗</span>
         </a>
         <button className="site-menu-toggle" type="button" onClick={() => setMenuOpen(true)} aria-expanded={menuOpen} aria-controls="site-menu">
@@ -69,7 +67,7 @@ export default function SiteHeader({ home = false }: { home?: boolean }) {
             </Link>
           ))}
         </nav>
-        <a className="site-menu-email" href="mailto:info@cable.capital">info@cable.capital ↗</a>
+        <a className="site-menu-email" href="mailto:chris@cable.capital">chris@cable.capital ↗</a>
       </dialog>
     </>
   );

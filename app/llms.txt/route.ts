@@ -12,10 +12,8 @@ const clean = (value: string) =>
     .replace(/\s+/g, ' ')
     .trim()
 
-const archiveLine = (entry: (typeof archive)[number]) => {
-  const status = entry.status ? ` Status: ${entry.status}.` : ''
-  return `- [${entry.title}](${absoluteHref(entry.href)}): ${entry.type}; ${entry.displayDate}.${status} ${clean(entry.deck)}`
-}
+const archiveLine = (entry: (typeof archive)[number]) =>
+  `- [${entry.title}](${absoluteHref(entry.href)}): ${entry.type}; ${entry.displayDate}. ${clean(entry.deck)}`
 
 export async function GET() {
   const orderedArchive = [...archive].sort((a, b) => b.date.localeCompare(a.date))
@@ -37,17 +35,16 @@ export async function GET() {
 
   const markdown = `# Cable Capital
 
-> The public investment and research archive of Chris Cable, an independent investor based in Sydney focused on technological shifts across AI, crypto and frontier science.
+> Cable Capital is the private investing and independent advisory practice of Chris Cable, based in Sydney. Chris has invested his own capital across digital assets and frontier technology since 2013, and works with a small number of family offices, funds and founders on private-market research and special situations.
 
-Cable Capital contains first-person investment theses, decision memos, original research and a dated selection of investments. Status labels such as Active conviction, STARTER and PASS describe Chris Cable's view at the date shown; they are not investment advice. Chris is the author unless a page states otherwise.
+Cable Capital contains first-person investment theses, decision memos, original research and a dated selection of investments. Memos describe Chris Cable's view at the date shown; nothing on the site is financial product advice. Chris is the author unless a page states otherwise. Advisory services are provided by CPC Consulting LLC.
 
 ## Start here
 
-- [Advisory](${BASE}/advisory): Research, strategy and capital advisory for founders, fund managers and investors, including fundraising, partnerships, restructuring and special situations.
+- [Advisory](${BASE}/advisory): Private markets and frontier tech (emerging manager reviews, deal and SPV terms, ongoing frontier coverage) and special situations and restructuring.
 - [About Chris Cable](${BASE}/about): Background, investment approach and canonical identity page.
-- [Selected investments](${BASE}/investments): A dated selection of funds, DAOs and venture investments, with Chris's role stated where relevant.
-- [Investment archive](${BASE}/thesis): Current theses and decision memos.
-- [Research archive](${BASE}/research): Original research and essays.
+- [Investments](${BASE}/investments): Funds and DAOs Chris backed early, and private company positions.
+- [Writing](${BASE}/writing): Investment memos, theses, original research and essays.
 
 ## Investment theses and memos
 
@@ -63,7 +60,7 @@ ${essays}
 
 ## Contact and updates
 
-- [Email Chris](mailto:info@cable.capital): Include what you are trying to decide, why it matters now and why Chris may be useful.
+- [Email Chris](mailto:chris@cable.capital): Include what you are trying to decide, why it matters now and why Chris may be useful.
 - [RSS feed](${BASE}/feed.xml): Updates to the public reasoning archive.
 
 ## Optional
