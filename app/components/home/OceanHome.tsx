@@ -75,8 +75,8 @@ export default function OceanHome() {
             <Link href="/advisory" className="explore-link">
               Advisory <span aria-hidden="true">↗</span>
             </Link>
-            <Link href="/writing" className="explore-link explore-link-quiet">
-              Read the writing
+            <Link href="/writing" className="explore-link">
+              Writing <span aria-hidden="true">↗</span>
             </Link>
           </div>
         </div>
