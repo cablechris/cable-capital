@@ -84,7 +84,7 @@ export default function OceanHome() {
 
       <section className="proof-strip content-width" aria-labelledby="proof-heading">
         <h2 id="proof-heading" className="eyebrow">
-          AMONG THE FIRST BACKERS
+          SEEDED
         </h2>
         <ul className="proof-list">
           {earlyBacker.map((item) => (
