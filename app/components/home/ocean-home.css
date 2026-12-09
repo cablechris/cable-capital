@@ -1079,3 +1079,43 @@ html:has(.cable-home) {
   grid-template-columns: 1fr;
   gap: 18px;
 }
+
+/* ---------- The record (ledger) ---------- */
+.cable-home .record-lead {
+  margin: 18px 0 28px;
+  font-family: var(--font-serif-site), Georgia, serif;
+  font-size: clamp(22px, 2vw, 28px);
+  color: rgba(234, 240, 238, 0.82);
+}
+.cable-home .record-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(255,255,255,0.12); }
+.cable-home .record-row {
+  display: grid;
+  grid-template-columns: 72px minmax(170px, 220px) minmax(0, 1fr) 200px;
+  gap: 28px;
+  padding: 26px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  align-items: baseline;
+}
+.cable-home .record-year { font-family: var(--font-sans-site), sans-serif; font-size: 13px; letter-spacing: 0.08em; color: rgba(234,240,238,0.55); }
+.cable-home .record-name h3 { margin: 0; font-family: var(--font-serif-site), Georgia, serif; font-weight: 500; font-size: clamp(22px, 1.9vw, 28px); line-height: 1.1; }
+.cable-home .record-role { margin: 6px 0 0; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(234,240,238,0.5); }
+.cable-home .record-then { margin: 0; font-size: 16px; line-height: 1.6; color: rgba(234,240,238,0.82); max-width: 62ch; }
+.cable-home .record-now { margin: 0; font-family: var(--font-serif-site), Georgia, serif; font-style: italic; font-size: 19px; line-height: 1.35; color: #8fd3c6; }
+.cable-home .record-also { margin: 22px 0 0; font-size: 15px; color: rgba(234,240,238,0.6); }
+
+/* ---------- Passes ---------- */
+.cable-home .pass-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.cable-home .pass-list h3 { margin: 0 0 8px; font-family: var(--font-serif-site), Georgia, serif; font-weight: 500; font-size: clamp(24px, 2.2vw, 32px); }
+.cable-home .pass-list p { margin: 0; font-size: 16px; line-height: 1.6; color: rgba(234,240,238,0.78); }
+.cable-home .pass-footnote { margin: 28px 0 0; font-size: 15px; color: rgba(234,240,238,0.6); }
+
+@media (max-width: 1100px) {
+  .cable-home .record-row { grid-template-columns: 64px minmax(150px, 190px) minmax(0, 1fr); }
+  .cable-home .record-now { grid-column: 3; }
+}
+@media (max-width: 700px) {
+  .cable-home .record-row { grid-template-columns: 1fr; gap: 8px; padding: 22px 0; }
+  .cable-home .record-now { grid-column: auto; }
+  .cable-home .record-now:empty { display: none; }
+  .cable-home .pass-list { grid-template-columns: 1fr; }
+}
