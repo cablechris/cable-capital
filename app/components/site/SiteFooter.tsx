@@ -5,9 +5,9 @@ export default function SiteFooter() {
     <footer className="site-closing">
       <div className="site-closing-grid">
         <div>
-          <p className="site-small-label">GOOD CONVERSATIONS START SOMEWHERE.</p>
+          <p className="site-small-label">WORKING THROUGH AN INVESTMENT OR A STRUCTURAL PROBLEM?</p>
           <a className="site-hello" href="mailto:chris@cable.capital">
-            Say <em>hello.</em>
+            Send it <em>over.</em>
             <span aria-hidden>↗</span>
           </a>
         </div>

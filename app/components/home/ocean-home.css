@@ -1126,3 +1126,35 @@ html:has(.cable-home) {
 .cable-home .record-passes { margin-top: 44px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.12); max-width: 760px; }
 .cable-home .record-passes h3 { margin: 0 0 10px; font-family: var(--font-serif-site), Georgia, serif; font-weight: 500; font-size: clamp(22px, 2vw, 28px); }
 .cable-home .record-passes p { margin: 0; font-size: 16px; line-height: 1.7; color: rgba(234,240,238,0.8); }
+
+/* ---------- Simple homepage ---------- */
+.cable-home .simple-section { max-width: 860px; padding: 96px 0 24px; }
+.cable-home .simple-section + .simple-section { padding-top: 72px; padding-bottom: 110px; }
+.cable-home .simple-lead { margin: 0 0 36px; font-family: var(--font-serif-site), Georgia, serif; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.25; color: rgba(234,240,238,0.92); max-width: 30ch; }
+.cable-home .simple-record { list-style: none; margin: 0 0 36px; padding: 0; }
+.cable-home .simple-record li { display: grid; grid-template-columns: 64px 190px minmax(0,1fr); gap: 20px; padding: 13px 0; align-items: baseline; }
+.cable-home .simple-year { font-size: 13px; letter-spacing: 0.06em; color: rgba(234,240,238,0.45); }
+.cable-home .simple-name { font-family: var(--font-serif-site), Georgia, serif; font-size: 22px; color: rgba(234,240,238,0.95); }
+.cable-home .simple-line { font-size: 15px; line-height: 1.55; color: rgba(234,240,238,0.62); }
+.cable-home .simple-note { margin: 0 0 28px; font-size: 15px; line-height: 1.6; color: rgba(234,240,238,0.62); }
+.cable-home .simple-links { display: flex; gap: 28px; flex-wrap: wrap; }
+@media (max-width: 700px) {
+  .cable-home .simple-section { padding-top: 64px; }
+  .cable-home .simple-record li { grid-template-columns: 52px minmax(0,1fr); gap: 4px 14px; }
+  .cable-home .simple-line { grid-column: 2; }
+}
+
+/* ---------- Plain homepage v3 ---------- */
+.cable-home .hero.hero-short { min-height: 680px; height: 86svh; }
+.cable-home .hero-intro.hero-intro-strong { color: rgba(234,240,238,0.9); font-size: 18px; line-height: 1.6; max-width: 44ch; }
+.cable-home .hero-proof { margin: 22px 0 0; font-size: 13px; letter-spacing: 0.02em; color: rgba(143,211,198,0.85); max-width: 60ch; }
+.cable-home .home-plain { padding: 96px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 56px 72px; }
+.cable-home .home-plain-last { display: block; padding: 88px 0 110px; }
+.cable-home .offer h2 { margin: 0 0 16px; font-family: var(--font-serif-site), Georgia, serif; font-weight: 500; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.2; color: rgba(234,240,238,0.95); max-width: 22ch; }
+.cable-home .offer p { margin: 0 0 22px; font-size: 16px; line-height: 1.7; color: rgba(234,240,238,0.72); max-width: 52ch; }
+.cable-home .plain-note { grid-column: 1 / -1; margin: 0; font-size: 15px; color: rgba(234,240,238,0.6); }
+.cable-home .plain-lead { margin: 0 0 24px; font-family: var(--font-serif-site), Georgia, serif; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.35; color: rgba(234,240,238,0.88); max-width: 40ch; }
+@media (max-width: 800px) {
+  .cable-home .home-plain { grid-template-columns: 1fr; padding-top: 64px; }
+  .cable-home .hero.hero-short { min-height: 640px; height: auto; }
+}
