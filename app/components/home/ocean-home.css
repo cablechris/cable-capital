@@ -1119,3 +1119,10 @@ html:has(.cable-home) {
   .cable-home .record-now:empty { display: none; }
   .cable-home .pass-list { grid-template-columns: 1fr; }
 }
+.cable-home .record-row { grid-template-columns: 72px minmax(170px, 230px) minmax(0, 1fr); }
+@media (max-width: 1100px) { .cable-home .record-row { grid-template-columns: 64px minmax(150px, 190px) minmax(0, 1fr); } }
+@media (max-width: 700px) { .cable-home .record-row { grid-template-columns: 1fr; } }
+.cable-home .record-then { max-width: 70ch; }
+.cable-home .record-passes { margin-top: 44px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.12); max-width: 760px; }
+.cable-home .record-passes h3 { margin: 0 0 10px; font-family: var(--font-serif-site), Georgia, serif; font-weight: 500; font-size: clamp(22px, 2vw, 28px); }
+.cable-home .record-passes p { margin: 0; font-size: 16px; line-height: 1.7; color: rgba(234,240,238,0.8); }
