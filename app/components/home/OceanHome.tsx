@@ -66,7 +66,7 @@ export default function OceanHome() {
           <div className="about-copy">
             <p>I started in equity research at RBS, then joined Diageo in Sydney and later New York, where I led insights and analytics. I bought my first bitcoin in 2013 and left Diageo in 2020 to invest full time.</p>
             <p>Along the way I was one of the first LPs in Numerai, Polychain and Bankless Ventures, helped set up Flamingo DAO, and backed companies like Apptronik, Varda and Aalo early.</p>
-            <p>I write up what I’m looking at here, including the deals I pass on. If you’d like a second opinion on a manager, a deal or a structure that’s gone sideways, I’d be glad to help.</p>
+            <p>I write up what I’m looking at here, including the deals I pass on. I also work with family offices, funds and founders on a wide range of things, from big investment decisions and tricky structures to bringing AI into how they work day to day. If you’re thinking something through, I’d love to hear about it.</p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "12px 32px" }}>
               <Link className="text-link" href="/advisory">
                 How I work with people <span aria-hidden="true">↗</span>
