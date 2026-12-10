@@ -34,15 +34,15 @@ export default function OceanHome() {
         <div className="hero-shade" />
         <SiteHeader home />
         <div className="hero-copy">
-          <h1>
-            Chris
+          <h1 className="hero-headline">
+            Most good ideas
             <br />
-            <em>Cable.</em>
+            <em>look strange at first.</em>
           </h1>
-          <p className="hero-intro">
-            I invest my own money in frontier technology and crypto,
-            <br />
-            and advise a handful of family offices, funds and founders.
+          <p className="hero-intro" style={{ maxWidth: "34rem" }}>
+            Bitcoin did in 2013. AI hedge funds did in 2015. I invest in things at their early
+            stages, write about what I find, and help a few family offices, funds and founders
+            see them sooner.
           </p>
           <a href="/advisory" className="explore-link">
             How I work with people <span aria-hidden="true">↗</span>

@@ -783,3 +783,8 @@ html:has(.cable-home) {
   .cable-home .row-meta .row-tag { display: inline; text-align: left; }
   .cable-home .row-arrow { grid-column: 3; grid-row: 1; }
 }
+
+.cable-home h1.hero-headline {
+  font-size: clamp(44px, 5.6vw, 96px);
+  line-height: 1;
+}
