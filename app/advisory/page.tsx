@@ -45,6 +45,27 @@ const offers = [
   },
 ]
 
+const recentWork = [
+  {
+    title: 'Cap table restructure',
+    client: 'DeFi lending protocol',
+    description:
+      'Restructured and simplified the company’s cap table, clearing the way for its next raise at a significantly higher valuation.',
+  },
+  {
+    title: 'Token restructure',
+    client: 'Leading crypto infrastructure protocol',
+    description:
+      'Scoped and proposed a token restructure, starting with an independent research phase before any redesign.',
+  },
+  {
+    title: 'Flamingo DAO',
+    client: 'Investment DAO, 2020',
+    description:
+      'Helped coordinate the formation of Flamingo DAO and brought in Union Square Ventures, Thrive and Polychain as members.',
+  },
+]
+
 const contactHref = 'mailto:chris@cable.capital?subject=Advisory%20enquiry'
 
 export default function Advisory() {
@@ -54,20 +75,19 @@ export default function Advisory() {
         <header className={styles.hero}>
           <p className={styles.label}>Advisory</p>
           <h1 className={styles.title}>
-            Independent<br />
-            <em>advisory.</em>
+            A clear view,<br />
+            <em>before it’s obvious.</em>
           </h1>
           <div className={styles.introduction}>
             <p className={styles.lead}>
-              I help family offices, funds and founders make better decisions about new
-              technology, whether that’s backing a manager or a deal, fixing a structure that’s
-              stopped working, or bringing AI into how they operate.
+              AI and digital assets are moving faster than most investment processes. I help
+              family offices, funds and founders work out what’s real, what it’s worth and what to
+              do about it.
             </p>
             <p>
-              I’ve been doing this with my own money for over a decade. I was one of the first
-              LPs in Numerai in 2015 and Polychain in 2016, well before it was obvious how
-              important AI and digital assets would become. Clients get that same early read, and
-              I do the work alongside them, from the first question to the final decision.
+              That might be a manager, a private deal, a structure that’s stopped working, or AI
+              inside your own business. I’ve made these calls with my own money for over a decade,
+              and I do the work alongside you.
             </p>
             <a className={styles.contactLink} href={contactHref}>Get in touch</a>
           </div>
@@ -87,6 +107,47 @@ export default function Advisory() {
                 </ul>
               </div>
             ))}
+          </div>
+        </section>
+
+        <section className={styles.capabilities} aria-labelledby="work-heading">
+          <h2 id="work-heading" className={styles.label}>Recent work</h2>
+          <div className={styles.workGrid}>
+            {recentWork.map(work => (
+              <div key={work.title} className={styles.capability}>
+                <p className={styles.workClient}>{work.client}</p>
+                <h3>{work.title}</h3>
+                <p>{work.description}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <figure className={styles.quote}>
+          <blockquote>
+            “Chris was instrumental in helping us navigate a tricky restructure. He is a creative
+            problem solver and great to work with. I wouldn’t hesitate in recommending him to help
+            navigate complex strategic decisions.”
+          </blockquote>
+          <figcaption>Co-founder, DeFi lending protocol</figcaption>
+        </figure>
+
+        <section className={styles.chapter} aria-labelledby="judgement-heading">
+          <h2 id="judgement-heading" className={styles.label}>Judgement, on the record</h2>
+          <div className={styles.prose}>
+            <p>
+              I was one of the first LPs in Numerai in 2015 and Polychain in 2016, well before it
+              was obvious how important AI and digital assets would become.
+            </p>
+            <p>
+              I passed on FTX twice. I was worried that their trading business was too closely
+              tied to the exchange, and that customer funds could end up mixed together. They did.
+            </p>
+            <p>
+              I publish my reasoning, including the deals I walk away from. My{' '}
+              <a className={styles.inlineLink} href="/memos/panthalassa">Panthalassa memo</a> is a
+              good example of what a diligence piece from me looks like.
+            </p>
           </div>
         </section>
 
@@ -113,6 +174,10 @@ export default function Advisory() {
               I do the work myself, and engagements have run from a couple of weeks to a couple
               of years. I’m paid by the client, and if I’m ever paid by another party to a deal,
               I’ll tell you before we start. I don’t invest alongside advisory clients.
+            </p>
+            <p>
+              Most work starts with a short call. If it looks like a fit, I’ll send a written
+              proposal with the scope, what you’ll get and the fee.
             </p>
             <p>
               I’m also fully AI-native. I use it across almost everything I do, from research and

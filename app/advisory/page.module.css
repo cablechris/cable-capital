@@ -156,7 +156,62 @@
   line-height: 1.2;
 }
 
+.workGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px 48px;
+  margin-top: 36px;
+  margin-bottom: 64px;
+}
+
+.workClient {
+  margin-bottom: 10px;
+  font-size: 13px !important;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--v2-oxblood) !important;
+}
+
+.quote {
+  margin: 0 0 64px;
+  padding: 40px 0;
+  border-top: 1px solid var(--v2-rule);
+  border-bottom: 1px solid var(--v2-rule);
+}
+
+.quote blockquote {
+  max-width: 34ch;
+  font-family: var(--v2-serif-font);
+  font-size: clamp(26px, 3vw, 38px);
+  line-height: 1.35;
+  color: var(--v2-ink);
+}
+
+.quote figcaption {
+  margin-top: 20px;
+  font-size: 14px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--v2-ink-3);
+}
+
+.inlineLink {
+  color: var(--v2-oxblood);
+  border-bottom: 1px solid currentColor;
+}
+
 @media (max-width: 760px) {
+  .workGrid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 48px;
+  }
+
+  .quote {
+    margin-bottom: 48px;
+    padding: 28px 0;
+  }
+
   .page {
     padding: 120px 24px 72px;
   }
