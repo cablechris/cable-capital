@@ -59,15 +59,15 @@ export default function Advisory() {
           </h1>
           <div className={styles.introduction}>
             <p className={styles.lead}>
-              Most of my time goes into my own portfolio. Alongside that, I work with a few
-              clients on one of two things: deciding whether to back something, or fixing a
-              structure that isn’t working.
+              I help family offices, funds and founders make better decisions about new
+              technology, whether that’s backing a manager or a deal, fixing a structure that’s
+              stopped working, or bringing AI into how they operate.
             </p>
             <p>
-              I started investing in AI and digital assets well before it was obvious how
-              important and disruptive they’d become, as one of the first LPs in Numerai in 2015
-              and Polychain in 2016. A lot of what I do for clients is help them spot those
-              shifts early.
+              I’ve been doing this with my own money for over a decade. I was one of the first
+              LPs in Numerai in 2015 and Polychain in 2016, well before it was obvious how
+              important AI and digital assets would become. Clients get that same early read, and
+              I do the work alongside them, from the first question to the final decision.
             </p>
             <a className={styles.contactLink} href={contactHref}>Get in touch</a>
           </div>
