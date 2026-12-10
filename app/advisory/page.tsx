@@ -80,9 +80,9 @@ export default function Advisory() {
           </h1>
           <div className={styles.introduction}>
             <p className={styles.lead}>
-              AI and digital assets are moving faster than most investment processes. I help
-              family offices, funds and founders work out what’s real, what it’s worth and what to
-              do about it.
+              AI lab SPVs, token deals, robotics rounds and GPU financings now land on family office
+              desks every week, often with a few days to decide. I help family offices, funds and
+              founders work out what’s real, what it’s worth and what to do about it.
             </p>
             <p>
               That might be a manager, a private deal, a structure that’s stopped working, or AI
