@@ -61,7 +61,7 @@ export default function Principal() {
 
           <div className="mt-10 flex items-center gap-8 v2-mono text-[11px] tracking-[0.22em] uppercase" style={{ color: 'var(--v2-ink-3)' }}>
             <Link href="/about" className="v2-link-underline pb-1">About</Link>
-            <a href="mailto:info@cable.capital" className="v2-link-underline pb-1">Direct email</a>
+            <a href="mailto:chris@cable.capital" className="v2-link-underline pb-1">Direct email</a>
           </div>
         </div>
       </div>

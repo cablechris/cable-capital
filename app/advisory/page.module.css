@@ -103,6 +103,31 @@
   color: var(--v2-ink-2);
 }
 
+.list {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+  padding-left: 0;
+  list-style: none;
+  font-size: 17px;
+  color: var(--v2-ink-2);
+}
+
+.list li {
+  position: relative;
+  padding-left: 22px;
+}
+
+.list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: .8em;
+  width: 10px;
+  height: 1px;
+  background: var(--v2-oxblood);
+}
+
 .chapter {
   display: grid;
   grid-template-columns: 1fr 2fr;

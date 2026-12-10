@@ -3,7 +3,7 @@ import V2Shell from '../v2/V2Shell'
 import styles from './page.module.css'
 
 const description =
-  'Independent research, strategy and capital advisory for founders, fund managers and investors. Led by Chris Cable.'
+  'Independent advisory from Chris Cable for family offices, funds and founders: deal diligence, manager selection, special situations and restructuring.'
 
 export const metadata: Metadata = {
   title: 'Advisory',
@@ -21,30 +21,31 @@ export const metadata: Metadata = {
   },
 }
 
-const capabilities = [
+const offers = [
   {
-    title: 'Strategic research & positioning',
-    description:
-      'Build the evidence and investment case behind a business, fund or opportunity. From market mapping and commercial diligence to investment theses and investor materials, we help clarify what matters and communicate it convincingly.',
+    title: 'Family offices and allocators',
+    note: 'Usually an ongoing retainer. Anything from a single question to regular support, for example:',
+    items: [
+      'Deciding whether to back a manager, a private deal or a secondary, and whether the terms are fair',
+      'Reviewing the portfolio you already have, especially tech and crypto',
+      'Getting up to speed on a new area like AI, robotics or energy',
+      'Helping you bring AI into how the family office or business runs day to day',
+      'Being a sounding board on bigger decisions, investment or otherwise',
+    ],
   },
   {
-    title: 'Capital strategy & fundraising',
-    description:
-      'Determine what capital is needed, who it should come from and how to approach them. We support fundraising preparation, investor identification, introductions and engagement for companies and investment funds.',
-  },
-  {
-    title: 'Partnerships & commercial opportunities',
-    description:
-      'Identify and develop relationships that can change a business\'s trajectory. This can include strategic investors, commercial partners, research institutions and opportunities to enter new markets.',
-  },
-  {
-    title: 'Restructuring & special situations',
-    description:
-      'Work through complex questions of ownership, incentives and liquidity. We evaluate strategic alternatives, develop transaction proposals and coordinate the stakeholders and specialist advisers needed to pursue them.',
+    title: 'Founders, boards and investors',
+    note: 'Usually a project, from a few weeks to a few months.',
+    items: [
+      'Tokens and equity that no longer line up, and the governance around them',
+      'Cap tables, funds or DAOs that need cleaning up or winding down',
+      'Getting ready for a raise or a transaction: the model, the data room, the story',
+      'Working alongside you through a specific decision, start to finish',
+    ],
   },
 ]
 
-const contactHref = 'mailto:info@cable.capital?subject=Advisory%20enquiry'
+const contactHref = 'mailto:chris@cable.capital?subject=Advisory%20enquiry'
 
 export default function Advisory() {
   return (
@@ -53,67 +54,81 @@ export default function Advisory() {
         <header className={styles.hero}>
           <p className={styles.label}>Advisory</p>
           <h1 className={styles.title}>
-            Research.<br />
-            Strategy.<br />
-            <em>Capital.</em>
+            Independent<br />
+            <em>advisory.</em>
           </h1>
           <div className={styles.introduction}>
             <p className={styles.lead}>
-              Cable Capital works with founders, fund managers and investors on questions of
-              growth, capital and ownership.
+              Most of my time goes into my own portfolio. Alongside that, I work with a few
+              clients on one of two things: deciding whether to back something, or fixing a
+              structure that isn’t working.
             </p>
             <p>
-              We combine independent research, commercial judgment and established relationships
-              to help clients assess opportunities, make decisions and move them forward.
+              I started investing in AI and digital assets well before it was obvious how
+              important and disruptive they’d become, as one of the first LPs in Numerai in 2015
+              and Polychain in 2016. A lot of what I do for clients is help them spot those
+              shifts early.
             </p>
             <a className={styles.contactLink} href={contactHref}>Get in touch</a>
           </div>
         </header>
 
         <section className={styles.capabilities} aria-labelledby="capabilities-heading">
-          <h2 id="capabilities-heading" className={styles.label}>Where we help</h2>
+          <h2 id="capabilities-heading" className={styles.label}>Who I work with</h2>
           <div className={styles.capabilityGrid}>
-            {capabilities.map(capability => (
-              <div key={capability.title} className={styles.capability}>
-                <h3>{capability.title}</h3>
-                <p>{capability.description}</p>
+            {offers.map(offer => (
+              <div key={offer.title} className={styles.capability}>
+                <h3>{offer.title}</h3>
+                <p>{offer.note}</p>
+                <ul className={styles.list}>
+                  {offer.items.map(item => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>
         </section>
 
-        <section className={styles.chapter} aria-labelledby="approach-heading">
-          <h2 id="approach-heading" className={styles.label}>How we work</h2>
+        <section className={styles.chapter} aria-labelledby="background-heading">
+          <h2 id="background-heading" className={styles.label}>Background</h2>
           <div className={styles.prose}>
             <p>
-              Every engagement starts with a specific question or opportunity. We establish the
-              facts, test the alternatives and agree on a practical course of action.
+              I spent my early career at RBS and Diageo before going out on my own in 2020. I’ve
+              been investing in crypto since 2013, was one of the first LPs in Numerai (2015),
+              Polychain (2016), Ox Partners (2019) and Bankless Ventures (2022), and helped set
+              up Flamingo DAO in 2020.
             </p>
             <p>
-              Work can range from a focused research assignment to an ongoing advisory
-              relationship, with direct involvement from Chris Cable throughout.
+              I’ve also backed companies including Apptronik, Varda, Aalo, Prime Intellect and
+              Pluralis. I’m based in Sydney and work across Australian and US hours.
             </p>
           </div>
         </section>
 
-        <section className={styles.chapter} aria-labelledby="perspective-heading">
-          <h2 id="perspective-heading" className={styles.label}>Our perspective</h2>
+        <section className={styles.chapter} aria-labelledby="approach-heading">
+          <h2 id="approach-heading" className={styles.label}>How I work</h2>
           <div className={styles.prose}>
             <p>
-              Cable Capital brings an investor’s perspective to advisory work, with a particular
-              interest in emerging technology and situations where commercial potential is
-              difficult to assess or realise.
+              I do the work myself, and engagements have run from a couple of weeks to a couple
+              of years. I’m paid by the client, and if I’m ever paid by another party to a deal,
+              I’ll tell you before we start. I don’t invest alongside advisory clients.
             </p>
             <p>
-              We take on a limited number of engagements where our research, judgment and
-              relationships can make a meaningful contribution.
+              I’m also fully AI-native. I use it across almost everything I do, from research and
+              investing to everyday admin. I really enjoy helping people work out where it can
+              make things easier, whether in a business, an investment process or their personal
+              life.
             </p>
           </div>
         </section>
 
         <section className={styles.contact} aria-labelledby="advisory-contact-heading">
-          <h2 id="advisory-contact-heading">Have something you’re working through?</h2>
-          <p>Get in touch to discuss a potential engagement.</p>
+          <h2 id="advisory-contact-heading">Looking at something?</h2>
+          <p>
+            Or just want to talk something through? Drop me a note at chris@cable.capital.
+            I’d love to hear from you.
+          </p>
           <a className={styles.contactLink} href={contactHref}>Email Chris</a>
         </section>
       </article>

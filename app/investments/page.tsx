@@ -11,18 +11,17 @@ type LogoItem = { name: string; href?: string; src?: string; alt?: string }
 
 const selectedRecord = [
   { year: '2013', name: 'Bitcoin', role: 'Initial investment' },
-  { year: '2015', name: 'Numerai', role: 'Seeded' },
-  { year: '2016', name: 'Polychain Capital', role: 'Seeded' },
-  { year: '2017', name: '1kx', role: 'Seeded' },
+  { year: '2015', name: 'Numerai', role: 'Early LP' },
+  { year: '2016', name: 'Polychain Capital', role: 'Early LP' },
+  { year: '2019', name: 'Ox Partners', role: 'Early LP' },
   { year: '2020', name: 'Flamingo DAO', role: 'Helped establish' },
-  { year: '2022', name: 'Bankless Ventures', role: 'Seeded' },
+  { year: '2022', name: 'Bankless Ventures', role: 'Early LP' },
 ]
 
 const logos: { funds: LogoItem[]; daos: LogoItem[]; venture: LogoItem[] } = {
   funds: [
     { href: 'https://numer.ai/', src: '/assets/logos/numerai.png', alt: 'Numerai logo', name: 'Numerai' },
     { href: 'https://polychain.capital/', src: '/assets/logos/Polychain.png', alt: 'Polychain Capital logo', name: 'Polychain' },
-    { href: 'https://1kx.capital/', name: '1kx' },
     { href: 'https://bankless.ventures/', src: '/assets/logos/banklessventures.png', alt: 'Bankless Ventures logo', name: 'Bankless Ventures' },
     { href: 'https://ox.partners/', src: '/assets/logos/0xpartners.png', alt: 'Ox Partners logo', name: 'Ox Partners' },
   ],
@@ -133,7 +132,7 @@ export default function Investments() {
             Selected investments
           </div>
           <p className="text-[16px] leading-[1.7] lg:col-span-9 max-w-[58ch]" style={{ color: 'var(--v2-ink-3)' }}>
-            Funds I helped seed, DAOs I was a founding member of, and early venture bets.
+            Funds where I was one of the first LPs, DAOs I was a founding member of, and early venture bets.
           </p>
         </div>
 

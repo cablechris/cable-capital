@@ -43,7 +43,7 @@ Cable Capital contains first-person investment theses, decision memos, original 
 
 ## Start here
 
-- [Advisory](${BASE}/advisory): Research, strategy and capital advisory for founders, fund managers and investors, including fundraising, partnerships, restructuring and special situations.
+- [Advisory](${BASE}/advisory): Independent advisory for family offices, funds and founders: deal diligence, manager selection, special situations and restructuring.
 - [About Chris Cable](${BASE}/about): Background, investment approach and canonical identity page.
 - [Selected investments](${BASE}/investments): A dated selection of funds, DAOs and venture investments, with Chris's role stated where relevant.
 - [Investment archive](${BASE}/thesis): Current theses and decision memos.
@@ -63,7 +63,7 @@ ${essays}
 
 ## Contact and updates
 
-- [Email Chris](mailto:info@cable.capital): Include what you are trying to decide, why it matters now and why Chris may be useful.
+- [Email Chris](mailto:chris@cable.capital): Include what you are trying to decide, why it matters now and why Chris may be useful.
 - [RSS feed](${BASE}/feed.xml): Updates to the public reasoning archive.
 
 ## Optional

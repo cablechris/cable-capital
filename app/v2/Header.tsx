@@ -69,11 +69,11 @@ export default function Header() {
 
           <div className="flex items-center gap-3">
             <a
-              href="mailto:info@cable.capital"
+              href="mailto:chris@cable.capital"
               className="hidden sm:inline-flex v2-mono text-[11px] tracking-[0.18em] uppercase px-4 py-2 border rounded-full"
               style={{ borderColor: 'var(--v2-rule-strong)', color: 'var(--v2-ink)' }}
             >
-              info@cable.capital
+              chris@cable.capital
             </a>
 
             <button
@@ -125,11 +125,11 @@ export default function Header() {
                 </Link>
               ))}
               <a
-                href="mailto:info@cable.capital"
+                href="mailto:chris@cable.capital"
                 className="v2-mono text-[11px] tracking-[0.18em] uppercase mt-6"
                 style={{ color: 'var(--v2-ink-3)' }}
               >
-                info@cable.capital
+                chris@cable.capital
               </a>
             </nav>
           </motion.div>

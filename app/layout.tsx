@@ -12,14 +12,14 @@ export const metadata = {
     default: 'Cable Capital',
     template: '%s · Cable Capital',
   },
-  description: "A working archive of key ideas and theses. Deal memos and original research from the edges of AI, crypto, and frontier science.",
+  description: "Chris Cable. Private investing and independent advisory, with research on AI, crypto and frontier technology.",
   icons: {
     icon: '/favicon.svg',
     apple: '/favicon.svg',
   },
   openGraph: {
     title: "Cable Capital",
-    description: "A working archive of key ideas and theses. Deal memos and original research from the edges of AI, crypto, and frontier science.",
+    description: "Chris Cable. Private investing and independent advisory, with research on AI, crypto and frontier technology.",
     url: "https://cable.capital",
     siteName: "Cable Capital",
     locale: "en_AU",
@@ -28,7 +28,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Cable Capital",
-    description: "A working archive of key ideas and theses. Deal memos and original research from the edges of AI, crypto, and frontier science.",
+    description: "Chris Cable. Private investing and independent advisory, with research on AI, crypto and frontier technology.",
     creator: "@cablechris",
   },
 }

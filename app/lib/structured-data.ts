@@ -37,7 +37,7 @@ export const siteIdentityStructuredData = {
       '@id': structuredDataIds.organization,
       name: 'Cable Capital',
       url: SITE_URL,
-      email: 'info@cable.capital',
+      email: 'chris@cable.capital',
       description:
         'An independent investment and research practice focused on AI, crypto and frontier science.',
       founder: { '@id': structuredDataIds.person },

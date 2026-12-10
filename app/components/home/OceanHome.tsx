@@ -35,16 +35,17 @@ export default function OceanHome() {
         <SiteHeader home />
         <div className="hero-copy">
           <h1>
-            Drawn to
+            Chris
             <br />
-            the <em>edges.</em>
+            <em>Cable.</em>
           </h1>
           <p className="hero-intro">
-            Big ideas, specific bets
-            <br />& the occasional rabbit hole.
+            I invest my own money in frontier technology and crypto,
+            <br />
+            and advise a handful of family offices, funds and founders.
           </p>
-          <a href="#writing" className="explore-link">
-            Explore the thinking <span aria-hidden="true">↗</span>
+          <a href="/advisory" className="explore-link">
+            How I work with people <span aria-hidden="true">↗</span>
           </a>
         </div>
         <div className="hero-bottom">
@@ -58,15 +59,22 @@ export default function OceanHome() {
         <p className="eyebrow">01 / A LITTLE CONTEXT</p>
         <div className="about-body">
           <h2 id="about-heading">
-            Endlessly curious.
+            Private investing
             <br />
-            <em>Strong opinions, loosely held.</em>
+            <em>and independent advisory.</em>
           </h2>
           <div className="about-copy">
-            <p>I’m Chris Cable, an independent investor based in Sydney. I look for technological shifts before they become obvious. My interests are broad, but I tend to be drawn to products, platforms and ideas at the intersection of AI, crypto and frontier science.</p>
-            <Link className="text-link" href="/about">
-              More about me <span aria-hidden="true">↗</span>
-            </Link>
+            <p>I started in equity research at RBS, then joined Diageo in Sydney and later New York, where I led insights and analytics. I bought my first bitcoin in 2013 and left Diageo in 2020 to invest full time.</p>
+            <p>Along the way I was one of the first LPs in Numerai, Polychain and Bankless Ventures, helped set up Flamingo DAO, and backed companies like Apptronik, Varda and Aalo early.</p>
+            <p>I write up what I’m looking at here, including the deals I pass on. If you’d like a second opinion on a manager, a deal or a structure that’s gone sideways, I’d be glad to help.</p>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "12px 32px" }}>
+              <Link className="text-link" href="/advisory">
+                How I work with people <span aria-hidden="true">↗</span>
+              </Link>
+              <Link className="text-link" href="/about">
+                More about me <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -77,11 +85,11 @@ export default function OceanHome() {
       >
         <div className="section-top">
           <p className="eyebrow">02 / THE RECORD</p>
-          <span className="section-note">Ideas, followed further.</span>
+          <span className="section-note">Including the deals I passed on.</span>
         </div>
         <div className="section-heading">
           <h2 id="writing-heading">
-            Selected <em>thinking.</em>
+            Selected <em>research.</em>
           </h2>
           <Link className="text-link" href="/thesis">
             All theses & memos <span aria-hidden="true">↗</span>

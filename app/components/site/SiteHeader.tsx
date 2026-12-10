@@ -49,7 +49,7 @@ export default function SiteHeader({ home = false }: { home?: boolean }) {
             </Link>
           ))}
         </nav>
-        <a className="site-contact" href="mailto:info@cable.capital">
+        <a className="site-contact" href="mailto:chris@cable.capital">
           Get in touch <span aria-hidden="true">↗</span>
         </a>
         <button className="site-menu-toggle" type="button" onClick={() => setMenuOpen(true)} aria-expanded={menuOpen} aria-controls="site-menu">
@@ -69,7 +69,7 @@ export default function SiteHeader({ home = false }: { home?: boolean }) {
             </Link>
           ))}
         </nav>
-        <a className="site-menu-email" href="mailto:info@cable.capital">info@cable.capital ↗</a>
+        <a className="site-menu-email" href="mailto:chris@cable.capital">chris@cable.capital ↗</a>
       </dialog>
     </>
   );

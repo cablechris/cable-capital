@@ -15,7 +15,7 @@ export default function Footer() {
               Direct inquiries
             </div>
             <a
-              href="mailto:info@cable.capital"
+              href="mailto:chris@cable.capital"
               className="v2-serif"
               style={{
                 fontSize: 'clamp(2rem, 4vw, 3.25rem)',
@@ -23,7 +23,7 @@ export default function Footer() {
                 letterSpacing: '-0.015em',
               }}
             >
-              info@cable.capital
+              chris@cable.capital
             </a>
             <p className="mt-8 text-[15px] leading-[1.65]" style={{ color: 'rgba(246,242,234,0.7)', maxWidth: 'min(40ch, 100%)' }}>
               If you've come this far, don't be afraid to reach out!
