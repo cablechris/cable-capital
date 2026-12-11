@@ -43,9 +43,24 @@ const offers = [
       'Working alongside you through a specific decision, start to finish',
     ],
   },
+  {
+    title: 'Technology companies coming to Australia',
+    note: 'A short sprint, usually ahead of your first full-time local hire.',
+    items: [
+      'Testing whether there is real Australian demand before you commit',
+      'Adapting your positioning and commercial approach for the local market',
+      'Opening doors to the first executives, partners and customers',
+    ],
+  },
 ]
 
 const recentWork = [
+  {
+    title: 'GPU financing',
+    client: 'US AI compute business',
+    description:
+      'Structuring a senior secured, asset-backed debt raise for a business that buys and hosts GPUs for AI workloads.',
+  },
   {
     title: 'Cap table restructure',
     client: 'DeFi lending protocol',
@@ -57,12 +72,6 @@ const recentWork = [
     client: 'DeFi derivatives protocol',
     description:
       'Worked with the team through the early issues of moving to a new name and platform, keeping the transition on track.',
-  },
-  {
-    title: 'Token restructure',
-    client: 'Leading crypto infrastructure protocol',
-    description:
-      'Developed a token restructure proposal, built around an independent research phase before any changes to the token.',
   },
 ]
 
