@@ -50,19 +50,19 @@ const recentWork = [
     title: 'Cap table restructure',
     client: 'DeFi lending protocol',
     description:
-      'Restructured and simplified the company’s cap table, clearing the way for its next raise at a significantly higher valuation.',
+      'Untangled and streamlined the company’s cap table ahead of its next round, which helped it raise at a significantly higher valuation.',
+  },
+  {
+    title: 'Relaunch and transition',
+    client: 'DeFi derivatives protocol',
+    description:
+      'Worked with the team through the early issues of moving to a new name and platform, keeping the transition on track.',
   },
   {
     title: 'Token restructure',
     client: 'Leading crypto infrastructure protocol',
     description:
-      'Scoped and proposed a token restructure, starting with an independent research phase before any redesign.',
-  },
-  {
-    title: 'Flamingo DAO',
-    client: 'Investment DAO, 2020',
-    description:
-      'Helped coordinate the formation of Flamingo DAO and brought in Union Square Ventures, Thrive and Polychain as members.',
+      'Developed a token restructure proposal, built around an independent research phase before any changes to the token.',
   },
 ]
 
