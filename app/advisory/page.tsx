@@ -47,11 +47,12 @@ export default function Advisory() {
             <p>I’ll identify where your team loses time, compare automation with simpler fixes and test the most promising change. If it works, I can manage vendors, integrate systems and lead the rollout.</p>
             <p>At Diageo, I led a <strong>US$10 million</strong>, three-year transformation that gave US sales and marketing teams one reporting platform they used daily. I also helped assess the effectiveness of <strong>US$1 billion</strong> in annual advertising and promotions.</p>
             <details>
-              <summary>Example project · Capacity planning across multiple sites</summary>
-              <p><strong>Can we serve more clients without hiring?</strong> A provider has long waiting lists and rising overtime costs, yet some staff have gaps in their schedules. Before approving new hires, the CEO wants to know where capacity is genuinely constrained.</p>
-              <p>I’d bring referral, rostering and payroll data together to compare demand with available hours by location, skill and time of day. With operations and finance, I’d separate staffing shortages from scheduling gaps, travel time and delays in matching clients to services.</p>
-              <p>I’d pilot a revised process at one site, testing whether AI can extract service requirements from de-identified referrals more accurately or quickly than the existing process. Staff would verify each match. We’d compare results with a simpler rules-based approach.</p>
-              <p>You’d get a recommendation on where to hire, where to change scheduling and whether automation pays for itself. The business case would weigh waiting times, overtime and cost per completed visit against integration costs, privacy risks and staff training.</p>
+              <summary>Prior project · Capacity planning across multiple sites</summary>
+              <p><strong>Can we serve more clients without hiring?</strong> A provider had long waiting lists and rising overtime costs, yet some staff had gaps in their schedules. Before approving new hires, the CEO wanted to know where capacity was genuinely constrained.</p>
+              <p>I integrated referral, rostering and payroll data to compare demand with available hours by location, skill and time of day. Working with operations and finance, I distinguished staffing shortages from scheduling gaps, travel time and delays in matching clients to services.</p>
+              <p>At one site, I tested whether AI could extract service requirements from de-identified referrals faster or more accurately than the existing process. Staff verified each match and compared the results with a simpler rules-based approach.</p>
+              <p>We recommended where to hire and where to adjust schedules, and estimated the return on investment in automation.</p>
+              <p>The analysis identified more than 250 hours of potential labour savings and hundreds of thousands of dollars in cost reduction opportunities through improved workforce utilisation, reduced overtime and a lower cost per completed visit.</p>
             </details>
             <a className={styles.action} href="mailto:info@cable.capital?subject=Business%20transformation">Discuss a transformation project</a>
           </div>
