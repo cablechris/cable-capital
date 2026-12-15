@@ -33,7 +33,7 @@ export default function Advisory() {
           <div>
             <p className={styles.lead}>I help leadership teams decide what to change and lead the work to make it happen.</p>
             <p>I work with organisations introducing AI into everyday operations, and with crypto founders facing complex decisions about funding and ownership.</p>
-            <a className={styles.action} href="#engagements">AI &amp; transformation</a>
+            <a className={styles.action} href="#transformation">AI &amp; transformation</a>
             <a className={styles.action} href="#special-situations">Crypto special situations</a>
           </div>
         </header>
