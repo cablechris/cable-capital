@@ -67,9 +67,11 @@ export default function Advisory() {
             <p>I help founders, foundations and investors work through token restructures, funding decisions and potential acquisitions. We trace where revenue goes, who controls it and what each party stands to gain or lose.</p>
             <p>I’ve invested in crypto since 2013 and was an early backer of Polychain Capital and 1kx.</p>
             <details>
-              <summary>Example project · A pre-raise review</summary>
-              <p>Suppose the company needs working capital while tokenholders expect protocol fees to fund buybacks. I’d compare the existing arrangement with two alternatives and model the impact of lower usage and the next token unlock.</p>
-              <p>You’d get a working model and a board paper showing the effect on runway, shareholder interests and tokenholder incentives, with the outstanding questions for legal and tax advisers.</p>
+              <summary>Current engagement · Token restructuring and transition to private ownership</summary>
+              <p><strong>How do you transition a tokenised business to private ownership while protecting stakeholder interests?</strong></p>
+              <p>I’m working with an established decentralised finance protocol to evaluate and structure a transition to private ownership, addressing the competing economic interests of tokenholders, shareholders and the operating business.</p>
+              <p>The engagement focuses on assessing alternative transaction structures, tokenholder compensation, valuation methodologies and the implications for governance, capital allocation and future financing.</p>
+              <p>The objective is to simplify the capital structure, establish a sustainable long-term ownership model and give management greater flexibility to raise capital, pursue acquisitions and reinvest in the business.</p>
             </details>
             <a className={styles.action} href="mailto:info@cable.capital?subject=Token%20structure%20review">Discuss a restructuring</a>
           </div>
