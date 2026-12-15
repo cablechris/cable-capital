@@ -41,8 +41,7 @@ export default function About() {
           <span className="about-water-action">Visit Little Manly <span className="sr-only">(opens in a new tab)</span></span>
         </a>
         <section className="about-chapter" aria-labelledby="conversation-heading">
-          <p className="about-label">Good conversations</p>
-          <h2 id="conversation-heading">Compare notes.</h2>
+          <p id="conversation-heading" className="about-label">Good conversations</p>
           <div className="about-prose"><p>I&rsquo;m always interested in meeting founders and builders, fellow investors, and researchers working on questions that deserve more attention. If something here overlaps with your work, or you see it differently, I&rsquo;d enjoy hearing from you.</p></div>
           <a className="about-inline-link" href="mailto:info@cable.capital">Say hello <span aria-hidden="true">↗</span></a>
           <div><Link className="about-inline-link" href="/advisory">Advisory <span aria-hidden="true">↗</span></Link></div>
