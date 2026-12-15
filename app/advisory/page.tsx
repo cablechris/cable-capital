@@ -39,19 +39,15 @@ export default function Advisory() {
         </header>
 
         <section className={styles.caseStudy} aria-labelledby="diageo">
-          <p className={styles.label}>Enterprise experience &nbsp; / &nbsp; Diageo, New York</p>
-          <h2 id="diageo">One reporting platform for US sales and marketing.</h2>
-          <div className={styles.metrics}>
-            <div><strong>US$10m</strong>Three-year transformation programme I led</div>
-            <div><strong>US$1bn</strong>Annual advertising and promotional spend I helped evaluate</div>
-            <div><strong>Daily</strong>Use across the US sales and marketing teams</div>
+          <div>
+            <p className={styles.label}>Diageo &nbsp; / &nbsp; New York</p>
+            <h2 id="diageo">Changing how Diageo’s US teams made <em>commercial decisions.</em></h2>
           </div>
-          <details>
-            <summary>What the programme involved</summary>
-            <p>I led Insights and Analytics at Diageo in New York. Part of my job was to help the US business get more from its advertising and promotions budget.</p>
-            <p>I led the rollout of an analytics platform that brought together data from supply through to consumer insights. The work involved complex systems migrations, multiple technology vendors and coordination across business functions.</p>
-            <p>The platform became the system of record for all internal and external reporting across the US business. Sales and marketing teams used it every day to guide commercial decisions.</p>
-          </details>
+          <div className={styles.story}>
+            <p>Every day, Diageo’s US sales and marketing teams used the analytics platform my team built to guide their decisions. It became the system of record for all internal and external reporting across the US business.</p>
+            <p>I led Insights and Analytics in New York. My remit included helping Diageo get more from its <strong>US$1 billion annual advertising and promotions budget</strong> in the United States.</p>
+            <p>I led the <strong>US$10 million, three-year transformation programme</strong> to build and deploy the platform. We coordinated multiple technology vendors and teams across the business, migrated legacy systems and integrated data from across the supply chain with consumer insights.</p>
+          </div>
         </section>
 
         <section id="transformation" className={styles.practice} aria-labelledby="workflow">
