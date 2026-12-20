@@ -3,7 +3,7 @@ import V2Shell from '../v2/V2Shell'
 import styles from './page.module.css'
 
 const description =
-  'Work directly with Chris Cable on AI and business transformation, token restructuring and special situations. Based in Sydney.'
+  'Chris Cable works with founders and fund managers on financing, investor communications, technology projects and token restructuring.'
 
 export const metadata: Metadata = {
   title: 'Advisory',
@@ -28,15 +28,30 @@ export default function Advisory() {
         <header className={styles.hero}>
           <div>
             <p className={styles.label}>Advisory by Chris Cable</p>
-            <h1>Strategy.<br />Technology.<br /><em>Transformation.</em></h1>
+            <h1>Working<br /><em>with me.</em></h1>
           </div>
           <div>
-            <p className={styles.lead}>I help leadership teams put AI to work and advise crypto founders on funding and ownership.</p>
+            <p className={styles.lead}>I help founders and fund managers make financing decisions, explain their strategy to investors and put technology to work.</p>
             <p>Work directly with me on a specific decision, or bring me in part-time to lead delivery.</p>
+            <a className={styles.action} href="#capital">Capital strategy</a>
             <a className={styles.action} href="#transformation">AI &amp; transformation</a>
             <a className={styles.action} href="#special-situations">Crypto special situations</a>
           </div>
         </header>
+
+        <section id="capital" className={styles.practice} aria-labelledby="capital-heading">
+          <div>
+            <p className={styles.label}>Capital strategy</p>
+            <h2 id="capital-heading">What will investors <em>ask next?</em></h2>
+          </div>
+          <div>
+            <p>I’ve backed emerging managers since 2015, including Numerai. I bring that investor’s perspective to the questions worth answering before you raise capital.</p>
+            <p>For a fund manager, I’d start with the evidence behind the strategy. Where does the edge come from? When might it disappear? How much capital can the strategy put to work before returns suffer?</p>
+            <p>For a founder, I’d compare the proposed raise with a smaller round or waiting. What milestone will the money buy, and how much ownership will you give up?</p>
+            <p>You’ll get a marked-up presentation and a short memo setting out the assumptions to test, gaps in the evidence and decisions to make before meeting investors.</p>
+            <a className={styles.action} href="mailto:info@cable.capital?subject=Capital%20strategy">Discuss a capital review</a>
+          </div>
+        </section>
 
         <section id="transformation" className={styles.practice} aria-labelledby="workflow">
           <div>
