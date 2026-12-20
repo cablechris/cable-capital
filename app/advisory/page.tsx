@@ -47,8 +47,8 @@ export default function Advisory() {
           <div>
             <p>I seeded Numerai and Polychain Capital. I bring that investor’s perspective to the questions worth answering before you raise capital.</p>
             <p>For a fund manager, I’d start with the evidence behind the strategy. Where does the edge come from? When might it disappear? How much capital can the strategy put to work before returns suffer?</p>
-            <p>For a founder, I’d compare the proposed raise with a smaller round or waiting. What milestone will the money buy, and how much ownership will you give up?</p>
-            <p>You’ll get a marked-up presentation and a short memo setting out the assumptions to test, gaps in the evidence and decisions to make before meeting investors.</p>
+            <p>I work with founders to compare financing terms and decide what to negotiate. A higher valuation can come with strings attached. I’ll model what each offer leaves you with at different exit prices and flag any investor rights that could limit your ability to raise again or sell the company.</p>
+            <p>For a pitch review, you’ll get a marked-up deck and a short memo on where the investment case needs stronger evidence. For a term sheet review, you’ll get a side-by-side comparison of the offers and a shortlist of negotiation priorities.</p>
             <a className={styles.action} href="mailto:info@cable.capital?subject=Capital%20strategy">Discuss a capital review</a>
           </div>
         </section>
