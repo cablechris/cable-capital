@@ -27,15 +27,15 @@ export default function About() {
             <h1 className="v2-serif text-4xl md:text-6xl">Chris Cable</h1>
           </div>
         </header>
-        <p className="about-intro">I invest my own capital and work with founders on how to finance and grow their businesses.</p>
+        <p className="about-intro">I invest my own capital and help founders decide how to finance and grow their businesses.</p>
+        <nav aria-label="Explore my work" className="flex flex-wrap gap-x-8 mb-7 -mt-8">
+          <Link className="about-inline-link min-h-11" href="/advisory">Work with me <span aria-hidden="true">↗</span></Link>
+          <Link className="about-inline-link min-h-11" href="/investments">Investments <span aria-hidden="true">↗</span></Link>
+        </nav>
         <div className="about-prose">
           <p>I backed Numerai in 2015, followed by Polychain Capital in 2016 and 1kx in 2017. Since 2020, I’ve managed my own portfolio of funds and direct investments.</p>
           <p>I started in equity research at RBS before moving to New York to lead Insights &amp; Analytics at Diageo. I led a three-year, US$10 million project to build a platform that sales and marketing teams across the US used every day. I also helped assess the effectiveness of US$1 billion in annual advertising and promotional spending.</p>
         </div>
-        <nav aria-label="Explore my work" className="flex flex-wrap gap-x-8">
-          <Link className="about-inline-link min-h-11" href="/advisory">Work with me <span aria-hidden="true">↗</span></Link>
-          <Link className="about-inline-link min-h-11" href="/investments">Investments <span aria-hidden="true">↗</span></Link>
-        </nav>
         <section className="about-chapter" aria-labelledby="research-heading">
           <h2 id="research-heading">What catches my attention</h2>
           <div className="about-prose">
