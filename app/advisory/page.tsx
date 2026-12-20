@@ -42,12 +42,12 @@ export default function Advisory() {
         <section id="capital" className={styles.practice} aria-labelledby="capital-heading">
           <div>
             <p className={styles.label}>Capital strategy</p>
-            <h2 id="capital-heading">What will investors <em>ask next?</em></h2>
+            <h2 id="capital-heading">Preparing to raise or <em>weighing an offer?</em></h2>
           </div>
           <div>
-            <p>I seeded Numerai and Polychain Capital. I bring that investor’s perspective to the questions worth answering before you raise capital.</p>
+            <p>I seeded Numerai and Polychain Capital. I bring an investor’s perspective to both the pitch and the terms of the deal.</p>
             <p>For a fund manager, I’d start with the evidence behind the strategy. Where does the edge come from? When might it disappear? How much capital can the strategy put to work before returns suffer?</p>
-            <p>I work with founders to compare financing terms and decide what to negotiate. A higher valuation can come with strings attached. I’ll model what each offer leaves you with at different exit prices and flag any investor rights that could limit your ability to raise again or sell the company.</p>
+            <p>If you’re weighing two term sheets, the higher valuation can still leave you with less when you sell. I’ll model how much you and your investors would each receive at different sale prices and flag any terms that give investors a veto over a future raise or sale.</p>
             <p>For a pitch review, you’ll get a marked-up deck and a short memo on where the investment case needs stronger evidence. For a term sheet review, you’ll get a side-by-side comparison of the offers and a shortlist of negotiation priorities.</p>
             <a className={styles.action} href="mailto:info@cable.capital?subject=Capital%20strategy">Discuss a capital review</a>
           </div>
