@@ -33,7 +33,7 @@ export default function About() {
           <Link className="about-inline-link min-h-11" href="/investments">Investments <span aria-hidden="true">↗</span></Link>
         </nav>
         <div className="about-prose">
-          <p>I backed Numerai in 2015, followed by Polychain Capital in 2016 and 1kx in 2017. Since 2020, I’ve managed my own portfolio of funds and direct investments.</p>
+          <p>I seeded Numerai, Polychain Capital and 1kx. Since 2020, I’ve managed my own portfolio of funds and direct investments.</p>
           <p>I started in equity research at RBS before moving to New York to lead Insights &amp; Analytics at Diageo. I led a three-year, US$10 million project to build a platform that sales and marketing teams across the US used every day. I also helped assess the effectiveness of US$1 billion in annual advertising and promotional spending.</p>
         </div>
         <section className="about-chapter" aria-labelledby="research-heading">
