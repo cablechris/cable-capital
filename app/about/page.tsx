@@ -1,12 +1,18 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import JsonLd from '../components/JsonLd'
-import { profilePageStructuredData } from '../lib/structured-data'
+import { profileDescription as description, profilePageStructuredData } from '../lib/structured-data'
 import V2Shell from '../v2/V2Shell'
 
+const title = 'Chris Cable | Investor and Operator'
+const images = [{ url: '/images/headshot.png', alt: 'Chris Cable' }]
+
 export const metadata = {
-  title: 'About',
-  description: 'Chris Cable: investor, operator and father based in Sydney. AI, crypto, frontier science, the barbell philosophy, and time on the water.',
+  title,
+  description,
+  alternates: { canonical: '/about' },
+  openGraph: { title, description, images, url: '/about', type: 'profile', siteName: 'Cable Capital' },
+  twitter: { card: 'summary', title, description, images, creator: '@cablechris' },
 }
 
 export default function About() {
@@ -14,37 +20,48 @@ export default function About() {
     <V2Shell>
       <JsonLd data={profilePageStructuredData} />
       <div className="about-personal max-w-[800px] mx-auto px-6 lg:px-10 pt-32 lg:pt-40 pb-28">
-        <div className="v2-mono text-[11px] tracking-[0.22em] uppercase mb-10" style={{ color: 'var(--v2-oxblood)' }}>A little context</div>
-        <div className="relative w-40 h-40 md:w-48 md:h-48 mb-10 overflow-hidden" style={{ background: 'var(--v2-ivory-2)', borderRadius: '4px' }}>
-          <Image src="/images/headshot.png" alt="Chris Cable" fill priority sizes="(max-width: 767px) 160px, 192px" className="object-cover" style={{ filter: 'grayscale(100%) contrast(1.05)' }} />
-        </div>
-        <h1 className="v2-serif text-5xl mb-8">Chris Cable</h1>
-        <p className="about-intro">Investor, operator, father. Based in Sydney, drawn to AI, crypto and frontier science.</p>
+        <header className="flex items-center gap-5 md:gap-8 mb-8">
+          <Image src="/images/headshot.png" alt="Chris Cable" width={128} height={128} priority className="w-20 h-20 md:w-32 md:h-32 shrink-0 rounded object-cover grayscale" />
+          <div>
+            <p className="about-label">Sydney, Australia</p>
+            <h1 className="v2-serif text-4xl md:text-6xl">Chris Cable</h1>
+          </div>
+        </header>
+        <p className="about-intro">I invest my own capital and work with founders on how to finance and grow their businesses.</p>
         <div className="about-prose">
-          <p>I began my career in investment banking as an equity analyst, before moving to New York to lead insights and analytics at Diageo. That path gave me a grounding in both financial analysis and the day-to-day decisions that shape a business.</p>
-          <p>Investing has been the thread throughout. I became interested in Bitcoin in 2013, began backing emerging alternative managers in 2015 and, since 2020, have managed a private portfolio across funds and direct investments.</p>
-          <p>Today, I follow questions across AI infrastructure, decentralized intelligence and frontier science. I develop theses, test ideas and write down what I see, including the evidence that would change my mind. This site is where I share that work.</p>
+          <p>I backed Numerai in 2015, followed by Polychain Capital in 2016 and 1kx in 2017. Since 2020, I’ve managed my own portfolio of funds and direct investments.</p>
+          <p>I started in equity research at RBS before moving to New York to lead Insights &amp; Analytics at Diageo. I led a three-year, US$10 million project to build a platform that sales and marketing teams across the US used every day. I also helped assess the effectiveness of US$1 billion in annual advertising and promotional spending.</p>
         </div>
+        <nav aria-label="Explore my work" className="flex flex-wrap gap-x-8">
+          <Link className="about-inline-link min-h-11" href="/advisory">Work with me <span aria-hidden="true">↗</span></Link>
+          <Link className="about-inline-link min-h-11" href="/investments">Investments <span aria-hidden="true">↗</span></Link>
+        </nav>
+        <section className="about-chapter" aria-labelledby="research-heading">
+          <h2 id="research-heading">What catches my attention</h2>
+          <div className="about-prose">
+            <p>Bitcoin caught my attention in 2013. These days I’m curious about who will own the infrastructure behind AI and how we might use it to extend human abilities. I write about what I’m learning and what would change my mind.</p>
+          </div>
+          <Link className="about-inline-link" href="/research">Read my research <span aria-hidden="true">↗</span></Link>
+        </section>
         <section className="about-chapter" aria-labelledby="barbell-heading">
           <p className="about-label">A philosophy for life</p>
           <h2 id="barbell-heading">The barbell, beyond investing.</h2>
           <div className="about-prose">
-            <p>The barbell philosophy resonates with me well beyond a portfolio. I try to look at most of life through that lens: build a strong foundation around what matters, while leaving room to explore, experiment and take considered risks.</p>
-            <p>That shows up in ordinary ways, too. I make a point of training in front of my kids, mostly with kettlebells. I&rsquo;m also trying to spend more time with them on the water, taking the boat out and fishing around Little Manly Point.</p>
+            <p>I like the idea of a barbell in life as much as in investing. Protect the things that matter most and leave plenty of room to take risks elsewhere.</p>
+            <p>I’m a father of three. I train with kettlebells in front of the kids so they grow up seeing it as an ordinary part of the day. I’m also trying to get us out on the water more often to fish around Little Manly Point.</p>
           </div>
           <Link className="about-inline-link" href="/barbell">Read my barbell philosophy <span aria-hidden="true">↗</span></Link>
         </section>
         <a className="about-water-card" href="https://little-manly-aerial.cablechriscable.chatgpt.site/" target="_blank" rel="noopener noreferrer">
           <span className="about-label">On the water</span>
           <span className="about-water-title">A little corner of Sydney Harbour.<span aria-hidden="true">↗</span></span>
-          <span className="about-water-copy">Explore Little Manly Point from above — where I take the boat out with the kids to go fishing.</span>
+          <span className="about-water-copy">Explore Little Manly Point from above.</span>
           <span className="about-water-action">Visit Little Manly <span className="sr-only">(opens in a new tab)</span></span>
         </a>
         <section className="about-chapter" aria-labelledby="conversation-heading">
           <p id="conversation-heading" className="about-label">Good conversations</p>
           <div className="about-prose"><p>I&rsquo;m always interested in meeting founders and builders, fellow investors, and researchers working on questions that deserve more attention. If something here overlaps with your work, or you see it differently, I&rsquo;d enjoy hearing from you.</p></div>
           <a className="about-inline-link" href="mailto:info@cable.capital">Say hello <span aria-hidden="true">↗</span></a>
-          <div><Link className="about-inline-link" href="/advisory">Advisory <span aria-hidden="true">↗</span></Link></div>
         </section>
       </div>
     </V2Shell>
