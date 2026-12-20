@@ -1,6 +1,6 @@
 const SITE_URL = 'https://cable.capital'
 
-export const profileDescription = 'Chris Cable is a Sydney-based investor and operator. He backed Numerai in 2015 and led a US$10 million analytics project at Diageo in New York.'
+export const profileDescription = 'Sydney investor and operator Chris Cable backed Numerai in 2015 and Polychain Capital in 2016. He led a US$10 million analytics project at Diageo.'
 
 export const structuredDataIds = {
   person: `${SITE_URL}/about#person`,
