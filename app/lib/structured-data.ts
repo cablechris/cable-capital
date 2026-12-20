@@ -1,5 +1,7 @@
 const SITE_URL = 'https://cable.capital'
 
+export const profileDescription = 'Chris Cable is a Sydney-based investor and operator. He backed Numerai in 2015 and led a US$10 million analytics project at Diageo in New York.'
+
 export const structuredDataIds = {
   person: `${SITE_URL}/about#person`,
   organization: `${SITE_URL}/#organization`,
@@ -16,8 +18,7 @@ export const siteIdentityStructuredData = {
       url: `${SITE_URL}/about`,
       image: `${SITE_URL}/images/headshot.png`,
       jobTitle: 'Independent investor',
-      description:
-        'Independent investor based in Sydney, focused on technological shifts across AI, crypto and frontier science.',
+      description: profileDescription,
       homeLocation: {
         '@type': 'Place',
         name: 'Sydney, Australia',
@@ -39,7 +40,7 @@ export const siteIdentityStructuredData = {
       url: SITE_URL,
       email: 'info@cable.capital',
       description:
-        'An independent investment and research practice focused on AI, crypto and frontier science.',
+        'An independent investment, research and advisory practice based in Sydney.',
       founder: { '@id': structuredDataIds.person },
     },
     {
@@ -60,8 +61,7 @@ export const profilePageStructuredData = {
   '@id': `${SITE_URL}/about#profile-page`,
   url: `${SITE_URL}/about`,
   name: 'Chris Cable',
-  description:
-    'Chris Cable is an independent investor based in Sydney, focused on AI, crypto and frontier science.',
+  description: profileDescription,
   mainEntity: { '@id': structuredDataIds.person },
   isPartOf: { '@id': structuredDataIds.website },
   inLanguage: 'en-AU',
