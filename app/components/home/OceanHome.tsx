@@ -40,8 +40,8 @@ export default function OceanHome() {
             the <em>edges.</em>
           </h1>
           <p className="hero-intro">
-            Big ideas, specific bets
-            <br />& the occasional rabbit hole.
+            I’m Chris Cable, an investor
+            <br />and operator based in Sydney.
           </p>
           <a href="#writing" className="explore-link">
             Explore the thinking <span aria-hidden="true">↗</span>
@@ -58,15 +58,17 @@ export default function OceanHome() {
         <p className="eyebrow">01 / A LITTLE CONTEXT</p>
         <div className="about-body">
           <h2 id="about-heading">
-            Endlessly curious.
+            Investing and
             <br />
-            <em>Strong opinions, loosely held.</em>
+            <em>working with founders.</em>
           </h2>
           <div className="about-copy">
-            <p>I’m Chris Cable, an independent investor based in Sydney. I look for technological shifts before they become obvious. My interests are broad, but I tend to be drawn to products, platforms and ideas at the intersection of AI, crypto and frontier science.</p>
-            <Link className="text-link" href="/about">
-              More about me <span aria-hidden="true">↗</span>
-            </Link>
+            <p>I’ve backed emerging fund managers since 2015, including Numerai. Earlier in my career, I led a US$10 million project to build an analytics platform for Diageo’s US business.</p>
+            <p>Today I invest my own capital, write about AI and crypto, and help founders work through financing decisions and complex technology projects.</p>
+            <div className="flex flex-wrap gap-x-8 gap-y-4">
+              <Link className="text-link" href="/advisory">Work with me <span aria-hidden="true">↗</span></Link>
+              <Link className="text-link" href="/about">More about me <span aria-hidden="true">↗</span></Link>
+            </div>
           </div>
         </div>
       </section>
