@@ -46,10 +46,10 @@ export default function Advisory() {
             <h2 id="founders-heading">Beyond the <em>cheque.</em></h2>
           </div>
           <div>
-            <p>I’ve written 25 angel cheques. I’ve worked closely with most of those founders long after the investment.</p>
-            <p>The part I enjoy most is getting to know a business well enough that a founder can call me halfway through a difficult decision and get an honest answer.</p>
-            <p>That might mean working out which market to enter first, finding a commercial partner, talking through a senior hire or deciding whose capital to take.</p>
-            <p>I’m happy to get directly involved. If we decide a partnership is worth pursuing, I can find the right people, start the conversations and work alongside you through the negotiation.</p>
+            <p>I’ve written 25 angel cheques and stayed closely involved with most of the founders I’ve backed.</p>
+            <p>At one company, I helped the founders put together a substantially larger capital raise and recapitalise the business. I also worked with them as they shifted the company’s focus to AI. The company has since grown significantly.</p>
+            <p>What I value about those relationships is the continuity. Knowing the business and the people behind it means I can challenge a decision, make a useful introduction or take the lead on a negotiation when it matters.</p>
+            <p>You don’t need to be raising capital to work with me. I can come in when you’re deciding which market to pursue, looking for a commercial partner or rethinking the direction of the business.</p>
             <a className={styles.action} href="mailto:info@cable.capital?subject=Working%20together">Tell me what you’re building</a>
           </div>
         </section>
