@@ -43,13 +43,13 @@ export default function Advisory() {
         <section id="founders" className={styles.practice} aria-labelledby="founders-heading">
           <div>
             <p className={styles.label}>Founders</p>
-            <h2 id="founders-heading">After the <em>cheque.</em></h2>
+            <h2 id="founders-heading">Beyond the <em>cheque.</em></h2>
           </div>
           <div>
-            <p>I’ve written 25 angel cheques. With most of those founders, the real work together began after I invested.</p>
-            <p>Sometimes you need someone who knows the business well enough to challenge a decision. Other times you need someone who can pick up the phone, get the right people in the room and take the work off your plate.</p>
-            <p>Say a potential partner wants exclusive access to your product. I can talk to customers to find out what you’d be giving up, work out what the partner would need to commit in return and join you at the negotiating table.</p>
-            <p>I can also work with you over time, from finding your first commercial partners to deciding when to raise and who you want around the table.</p>
+            <p>I’ve written 25 angel cheques. I’ve worked closely with most of those founders long after the investment.</p>
+            <p>The part I enjoy most is getting to know a business well enough that a founder can call me halfway through a difficult decision and get an honest answer.</p>
+            <p>That might mean working out which market to enter first, finding a commercial partner, talking through a senior hire or deciding whose capital to take.</p>
+            <p>I’m happy to get directly involved. If we decide a partnership is worth pursuing, I can find the right people, start the conversations and work alongside you through the negotiation.</p>
             <a className={styles.action} href="mailto:info@cable.capital?subject=Working%20together">Tell me what you’re building</a>
           </div>
         </section>
