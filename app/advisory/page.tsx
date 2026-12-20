@@ -3,7 +3,7 @@ import V2Shell from '../v2/V2Shell'
 import styles from './page.module.css'
 
 const description =
-  'Chris Cable works with founders and fund managers on financing, investor communications, technology projects and token restructuring.'
+  'Chris Cable works alongside founders and emerging fund managers on commercial strategy, partnerships, capital and technology.'
 
 export const metadata: Metadata = {
   title: 'Advisory',
@@ -31,25 +31,38 @@ export default function Advisory() {
             <h1>Working<br /><em>with me.</em></h1>
           </div>
           <div>
-            <p className={styles.lead}>I help founders and fund managers make financing decisions, explain their strategy to investors and put technology to work.</p>
-            <p>Work directly with me on a specific decision, or bring me in part-time to lead delivery.</p>
-            <a className={styles.action} href="#capital">Capital strategy</a>
+            <p className={styles.lead}>I work alongside founders and emerging fund managers as a commercial partner.</p>
+            <p>Bring me in to work through a decision, take the lead on a project or work with you part-time as the business grows.</p>
+            <a className={styles.action} href="#founders">Founders</a>
+            <a className={styles.action} href="#capital">Fund managers</a>
             <a className={styles.action} href="#transformation">AI &amp; transformation</a>
             <a className={styles.action} href="#special-situations">Crypto special situations</a>
           </div>
         </header>
 
-        <section id="capital" className={styles.practice} aria-labelledby="capital-heading">
+        <section id="founders" className={styles.practice} aria-labelledby="founders-heading">
           <div>
-            <p className={styles.label}>Capital strategy</p>
-            <h2 id="capital-heading">Preparing to raise or <em>weighing an offer?</em></h2>
+            <p className={styles.label}>Founders</p>
+            <h2 id="founders-heading">After the <em>cheque.</em></h2>
           </div>
           <div>
-            <p>I seeded Numerai and Polychain Capital. I bring an investor’s perspective to both the pitch and the terms of the deal.</p>
-            <p>For a fund manager, I’d start with the evidence behind the strategy. Where does the edge come from? When might it disappear? How much capital can the strategy put to work before returns suffer?</p>
-            <p>If you’re weighing two term sheets, the higher valuation can still leave you with less when you sell. I’ll model how much you and your investors would each receive at different sale prices and flag any terms that give investors a veto over a future raise or sale.</p>
-            <p>For a pitch review, you’ll get a marked-up deck and a short memo on where the investment case needs stronger evidence. For a term sheet review, you’ll get a side-by-side comparison of the offers and a shortlist of negotiation priorities.</p>
-            <a className={styles.action} href="mailto:info@cable.capital?subject=Capital%20strategy">Discuss a capital review</a>
+            <p>I’ve written 25 angel cheques. With most of those founders, the real work together began after I invested.</p>
+            <p>Sometimes you need someone who knows the business well enough to challenge a decision. Other times you need someone who can pick up the phone, get the right people in the room and take the work off your plate.</p>
+            <p>Say a potential partner wants exclusive access to your product. I can talk to customers to find out what you’d be giving up, work out what the partner would need to commit in return and join you at the negotiating table.</p>
+            <p>I can also work with you over time, from finding your first commercial partners to deciding when to raise and who you want around the table.</p>
+            <a className={styles.action} href="mailto:info@cable.capital?subject=Working%20together">Tell me what you’re building</a>
+          </div>
+        </section>
+
+        <section id="capital" className={styles.practice} aria-labelledby="capital-heading">
+          <div>
+            <p className={styles.label}>Emerging fund managers</p>
+            <h2 id="capital-heading">Building the firm <em>around the strategy.</em></h2>
+          </div>
+          <div>
+            <p>I seeded Numerai and Polychain Capital. When I look at a new manager, I want to understand where the edge comes from, when it might disappear and how much capital the strategy can put to work before returns suffer.</p>
+            <p>I can help you decide which investors are a good fit, prepare for diligence and work out what needs to be in place before you take on more capital. That can mean choosing which roles to hire for first or putting a reporting process in place that keeps investors informed without pulling the team away from research.</p>
+            <a className={styles.action} href="mailto:info@cable.capital?subject=Fund%20management">Discuss your fund</a>
           </div>
         </section>
 
