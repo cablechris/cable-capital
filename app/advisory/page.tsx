@@ -45,7 +45,7 @@ export default function Advisory() {
             <h2 id="capital-heading">What will investors <em>ask next?</em></h2>
           </div>
           <div>
-            <p>I’ve backed emerging managers since 2015, including Numerai and Polychain Capital. I bring that investor’s perspective to the questions worth answering before you raise capital.</p>
+            <p>I seeded Numerai and Polychain Capital. I bring that investor’s perspective to the questions worth answering before you raise capital.</p>
             <p>For a fund manager, I’d start with the evidence behind the strategy. Where does the edge come from? When might it disappear? How much capital can the strategy put to work before returns suffer?</p>
             <p>For a founder, I’d compare the proposed raise with a smaller round or waiting. What milestone will the money buy, and how much ownership will you give up?</p>
             <p>You’ll get a marked-up presentation and a short memo setting out the assumptions to test, gaps in the evidence and decisions to make before meeting investors.</p>
@@ -80,7 +80,7 @@ export default function Advisory() {
           </div>
           <div>
             <p>I help founders, foundations and investors work through token restructures, funding decisions and potential acquisitions. We trace where revenue goes, who controls it and what each party stands to gain or lose.</p>
-            <p>I first invested in Bitcoin in 2013 and backed 1kx in 2017.</p>
+            <p>I’ve invested in crypto since 2013 and was an early backer of 1kx.</p>
             <details>
               <summary>Current engagement · Token restructuring and transition to private ownership</summary>
               <p><strong>How do you transition a tokenised business to private ownership while protecting stakeholder interests?</strong></p>
