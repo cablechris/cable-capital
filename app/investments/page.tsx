@@ -185,7 +185,7 @@ export default function Investments() {
         {/* Venture bets */}
         <section>
           <div className="v2-mono text-[11px] tracking-[0.22em] uppercase mb-6" style={{ color: 'var(--v2-ink-4)' }}>
-            Venture bets
+            Select Venture bets
           </div>
           <LogoGrid items={logos.venture} />
         </section>
