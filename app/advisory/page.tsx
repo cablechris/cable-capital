@@ -46,7 +46,7 @@ export default function Advisory() {
             <h2 id="founders-heading">Beyond the <em>cheque.</em></h2>
           </div>
           <div>
-            <p>I’ve written 25 angel cheques and stayed closely involved with most of the founders I’ve backed.</p>
+            <p>I’ve written more than 25 angel cheques and stayed closely involved with most of the founders I’ve backed.</p>
             <p>At one company, I helped the founders put together a substantially larger capital raise and recapitalise the business. I also worked with them as they shifted the company’s focus to AI. The company has since grown significantly.</p>
             <p>What I value about those relationships is the continuity. Knowing the business and the people behind it means I can challenge a decision, make a useful introduction or take the lead on a negotiation when it matters.</p>
             <p>You don’t need to be raising capital to work with me. I can come in when you’re deciding which market to pursue, looking for a commercial partner or rethinking the direction of the business.</p>
