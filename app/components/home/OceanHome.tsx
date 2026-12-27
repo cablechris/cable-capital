@@ -63,7 +63,7 @@ export default function OceanHome() {
             <em>working with founders.</em>
           </h2>
           <div className="about-copy">
-            <p>I was a seed investor in Numerai and Polychain Capital. Earlier in my career, I led the development of Diageo’s marketing analytics platform, helping inform the allocation of US$1 billion in annual advertising and promotional spend.</p>
+            <p>I was a seed investor in Numerai and Polychain Capital. Earlier in my career, I led Insights &amp; Analytics at Diageo in the US, helping inform the allocation of US$1 billion in annual advertising and promotional investment.</p>
             <p>Today, I invest my own capital, write about AI and crypto, and work with founders on capital allocation, financing and technology strategy.</p>
             <div className="flex flex-wrap gap-x-8 gap-y-4">
               <Link className="text-link" href="/advisory">Work with me <span aria-hidden="true">↗</span></Link>
