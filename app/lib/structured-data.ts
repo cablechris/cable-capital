@@ -1,6 +1,6 @@
 const SITE_URL = 'https://cable.capital'
 
-export const profileDescription = 'Chris Cable is a Sydney-based investor and operator. He seeded Numerai and Polychain Capital and led a US$10 million analytics project at Diageo.'
+export const profileDescription = 'Chris Cable is a Sydney-based investor and operator. He was a seed investor in Numerai and Polychain Capital and led Insights & Analytics at Diageo in the US.'
 
 export const structuredDataIds = {
   person: `${SITE_URL}/about#person`,
