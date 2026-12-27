@@ -73,7 +73,12 @@ export default function Advisory() {
           </div>
           <div>
             <p>I’ll identify where your team loses time, compare automation with simpler fixes and test the most promising change. If it works, I can manage vendors, integrate systems and lead the rollout.</p>
-            <p>At Diageo, I led a <strong>US$10 million</strong>, three-year transformation that gave US sales and marketing teams one reporting platform they used daily. I also helped assess the effectiveness of <strong>US$1 billion</strong> in annual advertising and promotions.</p>
+            <details id="diageo">
+              <summary>Diageo · Rethinking a billion-dollar advertising budget</summary>
+              <p><strong>Were we spending enough to reach Baby Boomers?</strong> At Diageo, our US business spent US$1 billion a year on advertising and promotions. I wanted to understand how the attention we gave Millennials compared with the opportunity to reach older consumers.</p>
+              <p>Over three years, I worked with providers of consumer, shopper, brand and sales data. The challenge was knowing which questions each source could answer and where we needed to combine evidence from several of them.</p>
+              <p>When we brought that evidence together, we found we were substantially underinvesting in Baby Boomers relative to Millennials. The finding helped shift advertising spend towards Baby Boomers.</p>
+            </details>
             <details>
               <summary>Prior project · Capacity planning across multiple sites</summary>
               <p><strong>Can we serve more clients without hiring?</strong> A provider had long waiting lists and rising overtime costs, yet some staff had gaps in their schedules. Before approving new hires, the CEO wanted to know where capacity was genuinely constrained.</p>
