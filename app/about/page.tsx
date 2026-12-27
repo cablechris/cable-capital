@@ -34,7 +34,7 @@ export default function About() {
         </nav>
         <div className="about-prose">
           <p>I seeded Numerai, Polychain Capital and 1kx. Since 2020, I’ve managed my own portfolio of funds and direct investments.</p>
-          <p>I started in equity research at RBS before moving to New York to lead Insights &amp; Analytics at Diageo. I led a three-year, US$10 million project to build a platform that sales and marketing teams across the US used every day. I also helped assess the effectiveness of US$1 billion in annual advertising and promotional spending.</p>
+          <p>I started in equity research at RBS before moving to New York to lead Insights &amp; Analytics at Diageo. I led the development of a marketing analytics platform that sales and marketing teams across the US used every day. The platform helped guide how Diageo allocated US$1 billion a year to advertising and promotions.</p>
         </div>
         <section className="about-chapter" aria-labelledby="research-heading">
           <h2 id="research-heading">What catches my attention</h2>
